@@ -1,58 +1,79 @@
 {
-  "updatedAt": "2026-11-28T04:44:04.127Z",
+  "updatedAt": "2026-11-29T03:44:47.028Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-46108889577",
+  "edition": "github-46221724781",
   "items": [
     {
       "rank": 1,
-      "titleZh": "Shopify 称黑色星期五人工智能代理销售额增长 3.3 倍，但未给出具体数字 - Startup Fortune",
-      "titleEn": "Shopify says Black Friday AI agent sales rose 3.3x but gives no dollar figure - Startup Fortune",
+      "titleZh": "多模态人工智能整合情感语言以改进艺术风格分类 - Bioengineer.org",
+      "titleEn": "Multimodal AI Integrates Emotional Language to Improve Art Style Classification - Bioengineer.org",
       "source": "Google News AI",
-      "category": "Business",
-      "publishedAt": "2026-11-28",
-      "summaryZh": "Google News AI 报道了人工智能领域的业务发展。消息来源的关键点：Shopify 表示黑色星期五人工智能代理销售额增长了 3.3 倍，但没有给出具体金额 Startup Fortune",
-      "summaryEn": "Google News AI reports a business development in AI. Key point from the source: Shopify says Black Friday AI agent sales rose 3.3x but gives no dollar figure &nbsp;&nbsp; Startup Fortune",
-      "overviewZh": "Google News AI 发布了有关“Shopify 表示黑色星期五 AI 代理销售额增长了 3.3 倍，但没有给出美元数字 - Startup Fortune”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Shopify says Black Friday AI agent sales rose 3.3x but gives no dollar figure - Startup Fortune”.",
+      "category": "Model",
+      "publishedAt": "2026-11-29",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：多模态 AI 整合情感语言以改进艺术风格分类 Bioengineer.org",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Multimodal AI Integrates Emotional Language to Improve Art Style Classification &nbsp;&nbsp; Bioengineer.org",
+      "overviewZh": "Google News AI 发布了有关“多模式 AI 集成情感语言以改进艺术风格分类 - Bioengineer.org”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Multimodal AI Integrates Emotional Language to Improve Art Style Classification - Bioengineer.org”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUjRsTVhmM0lFRGZNcHZRZGlwWVRIMkQyLThYY0M3QmJINmc2N1M0STVuaEcxUEQ3R2hyQVdlRThkUGZuT3JBS0hzSkQxYWpjektwdklBOEZYcU83aWNTeklCcXY4ZnlqcVRvMHJuSm1rQmEyY01CNkNoQWRHNndDZnVYRUJaRFluR3F4SnJuVUJvY3Z6dXRJNExCdkxidnJHQlNCbWZnUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2psNDZlWkhqS0J4eFpFdVEtZXdQVGpXZzA5VU52V0hmaFNpLWtET3doT013NG1SQVhKeHg2cnlIeFprVkZVSXRxa3YtZFZxMGE5UTlRdDBTU0VqMkgtVGRiQTV6VE53NFRVVUZXVUdZUFNVdjZncV9LNEtvUm8wTEQyRmhXcVc5NGIxZV9zX1FnaHFoOTJMNExLc3FzRDdiLTBDcFdxUQ?oc=5"
         }
       ],
       "tags": [
-        "Agents",
-        "Business"
+        "AI"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Grand Theft Auto VI 证明了为什么效率不是一种美德",
-      "titleEn": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
+      "titleZh": "Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全",
+      "titleEn": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "source": "TechCrunch AI",
-      "category": "Infrastructure",
-      "publishedAt": "2026-11-26",
-      "summaryZh": "TechCrunch AI 报告了人工智能基础设施的发展情况。消息来源的关键点：在 Anthropic 进入公开市场的同一天，一款精心设计的人类视频游戏成为有史以来最成功的娱乐产品之一。",
-      "summaryEn": "TechCrunch AI reports an infrastructure development in AI. Key point from the source: On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "overviewZh": "TechCrunch AI 发布了有关“侠盗猎车手 VI 证明为什么效率不是美德”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Grand Theft Auto VI proves why efficiency isn’t a virtue”.",
+      "category": "Policy",
+      "publishedAt": "2026-11-28",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Sakana AI 旨在通过本土人工智能模型增强日本的产业竞争力。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "overviewZh": "TechCrunch AI 发布了有关“Sakana AI 首席执行官表示其本土模型不仅仅关乎日本国家安全”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Sakana AI’s CEO says its homegrown models are about more than Japan’s national security”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
         }
       ],
       "tags": [
-        "Products"
+        "Models"
       ]
     },
     {
       "rank": 3,
+      "titleZh": "三星正在测试一项可以改变已拍摄照片角度的功能",
+      "titleEn": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "source": "The Verge AI",
+      "category": "Industry",
+      "publishedAt": "2026-11-28",
+      "summaryZh": "The Verge AI 报道了人工智能的行业发展。来源要点：Android Authority 在 One UI 9.5 测试版中发现了代码，其中提到了一项名为 Recompose 的功能，该功能可能会让您在拍摄照片后更改照片的角度。",
+      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.",
+      "overviewZh": "The Verge AI 发布了有关“三星正在测试一项可以改变已拍摄照片角度的功能”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Samsung is testing a feature that changes the angle of photos you’ve already taken”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+        }
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "rank": 4,
       "titleZh": "推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准仪表板",
       "titleEn": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
       "source": "Hugging Face Blog",
@@ -74,43 +95,21 @@
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "Android 的 DIY 小部件带有一点氛围编码的乐趣",
-      "titleEn": "Android’s DIY widgets are a bit of vibe-coding fun",
-      "source": "The Verge AI",
-      "category": "Industry",
-      "publishedAt": "2026-11-27",
-      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源的关键点：除了处理我的日历之外，我还希望人工智能做一件事：告诉我我是否会错过公共汽车。",
-      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Aside from dealing with my calendar, there's one thing I want AI to do: tell me if I'm about to miss the bus.",
-      "overviewZh": "The Verge AI 发布了关于“Android 的 DIY 小部件有点振动编码的乐趣”的新更新。",
-      "overviewEn": "The Verge AI published a new update about “Android’s DIY widgets are a bit of vibe-coding fun”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
-        }
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "研究人员探索使用人工智能和智能传感器以经济实惠的方式快速提高食品安全 - Phys.org",
-      "titleEn": "Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably - Phys.org",
+      "titleZh": "OpenAI 反诉苹果，指控其窃取人工智能硬件机密并挤压供应商 - 拉丁时报",
+      "titleEn": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers - Latin Times",
       "source": "Google News AI",
-      "category": "Policy",
-      "publishedAt": "2026-11-28",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：研究人员探索使用人工智能和智能传感器来快速、经济地提高食品安全    Phys.org",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably &nbsp;&nbsp; Phys.org",
-      "overviewZh": "Google News AI 发布了有关“研究人员探索使用人工智能和智能传感器以快速、经济地提高食品安全 - Phys.org”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably - Phys.org”.",
+      "category": "Industry",
+      "publishedAt": "2026-11-29",
+      "summaryZh": "Google News AI 报道了人工智能的行业发展。来源要点：OpenAI 反诉苹果，指控其窃取 AI 硬件机密并挤压供应商 拉丁时报",
+      "summaryEn": "Google News AI reports an industry development in AI. Key point from the source: OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers &nbsp;&nbsp; Latin Times",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 反诉苹果，指控其窃取 AI 硬件机密并挤压供应商 - 拉丁时报”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers - Latin Times”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UbWc3dzZFQm91M1NzR2lYejZtWGJIaFBqN2Z3X3NvLVp4cnJ5Z3BFekxKWE91UGpDbnJyU2dfRE0yT1VLSS1CTEFOTC1EUl9PSnZzaHh0N2lVSXNvbzR1ZE5yRjItMDJESGFNbjhXWk85dw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWFJZldVS3pwY0Z3ZS05NDF4WFNjVk12b3pJU29DdDljQkxSM3NWalNxdUYwRVZMTE51V1V1UmZyRkw0cVBDdlhseUpQVTNKS3RHM3htNTZGOUVLWUlMaWNZNkp2U3hRY2VfdTBtelhCeGZLVHlqX25JZGszc3lvdnI3YTk?oc=5"
         }
       ],
       "tags": [
