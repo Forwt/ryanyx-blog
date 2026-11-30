@@ -1,53 +1,54 @@
 {
-  "updatedAt": "2026-11-29T03:44:47.028Z",
+  "updatedAt": "2026-11-30T04:14:46.335Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-46221724781",
+  "edition": "github-46351994007",
   "items": [
     {
       "rank": 1,
-      "titleZh": "多模态人工智能整合情感语言以改进艺术风格分类 - Bioengineer.org",
-      "titleEn": "Multimodal AI Integrates Emotional Language to Improve Art Style Classification - Bioengineer.org",
+      "titleZh": "谷歌 DeepMind 称 AI 正在加速 Gemini 的发展，但并未表明具体程度 - 创业财富",
+      "titleEn": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
       "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-11-29",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：多模态 AI 整合情感语言以改进艺术风格分类 Bioengineer.org",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Multimodal AI Integrates Emotional Language to Improve Art Style Classification &nbsp;&nbsp; Bioengineer.org",
-      "overviewZh": "Google News AI 发布了有关“多模式 AI 集成情感语言以改进艺术风格分类 - Bioengineer.org”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Multimodal AI Integrates Emotional Language to Improve Art Style Classification - Bioengineer.org”.",
+      "category": "Business",
+      "publishedAt": "2026-11-30",
+      "summaryZh": "Google News AI 报道了人工智能领域的业务发展。来源要点：Google DeepMind 表示 AI 正在加速 Gemini，但并未显示加速程度 Startup Fortune",
+      "summaryEn": "Google News AI reports a business development in AI. Key point from the source: Google DeepMind says AI is speeding up Gemini but hasn't shown how much &nbsp;&nbsp; Startup Fortune",
+      "overviewZh": "谷歌新闻 AI 发布了有关“谷歌 DeepMind 表示人工智能正在加速 Gemini 但尚未显示多少 - Startup Fortune”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNN2psNDZlWkhqS0J4eFpFdVEtZXdQVGpXZzA5VU52V0hmaFNpLWtET3doT013NG1SQVhKeHg2cnlIeFprVkZVSXRxa3YtZFZxMGE5UTlRdDBTU0VqMkgtVGRiQTV6VE53NFRVVUZXVUdZUFNVdjZncV9LNEtvUm8wTEQyRmhXcVc5NGIxZV9zX1FnaHFoOTJMNExLc3FzRDdiLTBDcFdxUQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM?oc=5"
         }
       ],
       "tags": [
-        "AI"
+        "Models",
+        "Business"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全",
-      "titleEn": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "titleZh": "Lovable 和 Replit 的印度竞争对手 Rocket 即将关闭",
+      "titleEn": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
       "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-11-28",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Sakana AI 旨在通过本土人工智能模型增强日本的产业竞争力。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "overviewZh": "TechCrunch AI 发布了有关“Sakana AI 首席执行官表示其本土模型不仅仅关乎日本国家安全”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Sakana AI’s CEO says its homegrown models are about more than Japan’s national security”.",
+      "category": "Business",
+      "publishedAt": "2026-11-29",
+      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：在 Accel 和 Salesforce Ventures 的支持下，Rocket 表示，在投资者取消了一轮融资计划后，公司只剩下几个月的时间了。",
+      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "overviewZh": "TechCrunch AI 发布了有关“Lovable 和 Replit 在印度的竞争对手 Rocket 即将关闭”的最新消息。",
+      "overviewEn": "TechCrunch AI published a new update about “Rocket, an Indian rival to Lovable and Replit, is shutting down”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
         }
       ],
       "tags": [
-        "Models"
+        "Business"
       ]
     },
     {
@@ -74,46 +75,46 @@
     },
     {
       "rank": 4,
-      "titleZh": "推出适用于 AMD Ryzen 和 Radeon 的 llama.cpp 基准仪表板",
-      "titleEn": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "source": "Hugging Face Blog",
+      "titleZh": "Anthropic：人工智能模型的护城河就在这里 - UncoverAlpha",
+      "titleEn": "Anthropic: The AI Model Moat Is Here - UncoverAlpha",
+      "source": "Google News AI",
       "category": "Model",
-      "publishedAt": "2026-11-26",
-      "summaryZh": "Hugging Face Blog 报道了人工智能模型的开发。来源要点：该报告重点介绍了 AMD Ryzen 和 Radeon 的 llama.cpp 基准仪表板。",
-      "summaryEn": "Hugging Face Blog reports a model development in AI. Key point from the source: The report focuses on Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon.",
-      "overviewZh": "Hugging Face 博客发布了有关“AMD Ryzen 和 Radeon 的 llama.cpp 基准仪表板简介”的新更新。",
-      "overviewEn": "Hugging Face Blog published a new update about “Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon”.",
+      "publishedAt": "2026-11-29",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：Anthropic：AI 模型护城河就在这里    UncoverAlpha",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Anthropic: The AI Model Moat Is Here &nbsp;&nbsp; UncoverAlpha",
+      "overviewZh": "谷歌新闻 AI 发布了有关“人择：人工智能模型护城河就在这里 - UncoverAlpha”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Anthropic: The AI Model Moat Is Here - UncoverAlpha”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5"
         }
       ],
       "tags": [
-        "AI"
+        "Models"
       ]
     },
     {
       "rank": 5,
-      "titleZh": "OpenAI 反诉苹果，指控其窃取人工智能硬件机密并挤压供应商 - 拉丁时报",
-      "titleEn": "OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers - Latin Times",
-      "source": "Google News AI",
-      "category": "Industry",
-      "publishedAt": "2026-11-29",
-      "summaryZh": "Google News AI 报道了人工智能的行业发展。来源要点：OpenAI 反诉苹果，指控其窃取 AI 硬件机密并挤压供应商 拉丁时报",
-      "summaryEn": "Google News AI reports an industry development in AI. Key point from the source: OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers &nbsp;&nbsp; Latin Times",
-      "overviewZh": "Google News AI 发布了有关“OpenAI 反诉苹果，指控其窃取 AI 硬件机密并挤压供应商 - 拉丁时报”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI Countersues Apple, Accusing It of Stealing AI Hardware Secrets and Squeezing Suppliers - Latin Times”.",
+      "titleZh": "Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全",
+      "titleEn": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "publishedAt": "2026-11-28",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Sakana AI 旨在通过本土人工智能模型增强日本的产业竞争力。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "overviewZh": "TechCrunch AI 发布了有关“Sakana AI 首席执行官表示其本土模型不仅仅关乎日本国家安全”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Sakana AI’s CEO says its homegrown models are about more than Japan’s national security”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOWFJZldVS3pwY0Z3ZS05NDF4WFNjVk12b3pJU29DdDljQkxSM3NWalNxdUYwRVZMTE51V1V1UmZyRkw0cVBDdlhseUpQVTNKS3RHM3htNTZGOUVLWUlMaWNZNkp2U3hRY2VfdTBtelhCeGZLVHlqX25JZGszc3lvdnI3YTk?oc=5"
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
         }
       ],
       "tags": [
-        "AI"
+        "Models"
       ]
     }
   ]
