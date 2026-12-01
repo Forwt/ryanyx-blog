@@ -1,72 +1,27 @@
 {
-  "updatedAt": "2026-11-30T04:14:46.335Z",
+  "updatedAt": "2026-12-01T11:51:47.144Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-46351994007",
+  "edition": "github-46640484979",
   "items": [
     {
       "rank": 1,
-      "titleZh": "谷歌 DeepMind 称 AI 正在加速 Gemini 的发展，但并未表明具体程度 - 创业财富",
-      "titleEn": "Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune",
-      "source": "Google News AI",
-      "category": "Business",
-      "publishedAt": "2026-11-30",
-      "summaryZh": "Google News AI 报道了人工智能领域的业务发展。来源要点：Google DeepMind 表示 AI 正在加速 Gemini，但并未显示加速程度 Startup Fortune",
-      "summaryEn": "Google News AI reports a business development in AI. Key point from the source: Google DeepMind says AI is speeding up Gemini but hasn't shown how much &nbsp;&nbsp; Startup Fortune",
-      "overviewZh": "谷歌新闻 AI 发布了有关“谷歌 DeepMind 表示人工智能正在加速 Gemini 但尚未显示多少 - Startup Fortune”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Google DeepMind says AI is speeding up Gemini but hasn't shown how much - Startup Fortune”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZGVYS045SFhROWl1V0N5akFhWnFEbUtpSWx4Y1A0QUdpZlNkcG9wSDVDdF9HQzduaDkxR2dIeDMyWktKX1FYbzI5dG5qUWxVaXMzcS1xQWNZd1Z5Qi1WTUQ2RDRiV1lVVkZPYy01WGVOSlQyN2k2RVE5NWtqMDN2SEg2VDAzYXlnRHV0LWNkdmo3eEJVckYtalJrdW9vSnM?oc=5"
-        }
-      ],
-      "tags": [
-        "Models",
-        "Business"
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "Lovable 和 Replit 的印度竞争对手 Rocket 即将关闭",
-      "titleEn": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "publishedAt": "2026-11-29",
-      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：在 Accel 和 Salesforce Ventures 的支持下，Rocket 表示，在投资者取消了一轮融资计划后，公司只剩下几个月的时间了。",
-      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "overviewZh": "TechCrunch AI 发布了有关“Lovable 和 Replit 在印度的竞争对手 Rocket 即将关闭”的最新消息。",
-      "overviewEn": "TechCrunch AI published a new update about “Rocket, an Indian rival to Lovable and Replit, is shutting down”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-        }
-      ],
-      "tags": [
-        "Business"
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "三星正在测试一项可以改变已拍摄照片角度的功能",
-      "titleEn": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "source": "The Verge AI",
+      "titleZh": "随着 NVIDIA 和医疗保健领导者加快研究速度，患者距离更好的治疗又近了一步",
+      "titleEn": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "source": "NVIDIA Blog",
       "category": "Industry",
-      "publishedAt": "2026-11-28",
-      "summaryZh": "The Verge AI 报道了人工智能的行业发展。来源要点：Android Authority 在 One UI 9.5 测试版中发现了代码，其中提到了一项名为 Recompose 的功能，该功能可能会让您在拍摄照片后更改照片的角度。",
-      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it.",
-      "overviewZh": "The Verge AI 发布了有关“三星正在测试一项可以改变已拍摄照片角度的功能”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Samsung is testing a feature that changes the angle of photos you’ve already taken”.",
+      "publishedAt": "2026-12-01",
+      "summaryZh": "NVIDIA 博客报道了人工智能的行业发展。消息来源的要点：NVIDIA 和美国生命科学领导者正在利用人工智能推进生物医学研究、开发潜在的治疗方法并使专业护理更贴近患者。",
+      "summaryEn": "NVIDIA Blog reports an industry development in AI. Key point from the source: NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.",
+      "overviewZh": "NVIDIA 博客发布了有关“随着 NVIDIA 和医疗保健领导者加速研究，患者更接近更好的治疗”的最新更新。",
+      "overviewEn": "NVIDIA Blog published a new update about “Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
         }
       ],
       "tags": [
@@ -74,47 +29,94 @@
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "Anthropic：人工智能模型的护城河就在这里 - UncoverAlpha",
-      "titleEn": "Anthropic: The AI Model Moat Is Here - UncoverAlpha",
+      "rank": 2,
+      "titleZh": "OpenAI 推出人工智能药物发现模型考试 - C&EN",
+      "titleEn": "OpenAI launches exam for AI drug discovery models - C&EN",
       "source": "Google News AI",
       "category": "Model",
-      "publishedAt": "2026-11-29",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：Anthropic：AI 模型护城河就在这里    UncoverAlpha",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Anthropic: The AI Model Moat Is Here &nbsp;&nbsp; UncoverAlpha",
-      "overviewZh": "谷歌新闻 AI 发布了有关“人择：人工智能模型护城河就在这里 - UncoverAlpha”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Anthropic: The AI Model Moat Is Here - UncoverAlpha”.",
+      "publishedAt": "2026-12-01",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：OpenAI 推出人工智能药物发现模型考试 C&EN",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: OpenAI launches exam for AI drug discovery models &nbsp;&nbsp; C&EN",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 推出人工智能药物发现模型考试 - C&EN”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI launches exam for AI drug discovery models - C&EN”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGQ2tqaDZGVXlUdDR4WmU2WjBfdVFLNmNJeTJuMGw2cW5IOHJnZWdBTHY3THd2TWpxSXJmQ1FQaWx2VU5IY1BNVWlVS1VVS1lhQzVtaXloaXpQVzE1dDZWQXpoeERfU2Q3NXZYdTRFQ1k3MlJa?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFwTEFUWndKLW1DY3YwVkFLSzdDdlQ2RzVjUVR2N3RQLUExZW9uTnFGRDF3M2ZjLWhxOHN5V1d0cS1FTXN1MkdwTmFwWHdmeEpPbDR5QWRuZ21aRng0OU04UFZIU3FoSjVxS2Q4dlJVdU1NRS1KdmwtdVluTmx6YWRyMGFZcW8zYlJVMjBzNktfN1U3cHF4ZVI3SQ?oc=5"
         }
       ],
       "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "Anthropic 的首席执行官仍在呼吁有人给人工智能踩刹车",
+      "titleEn": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "source": "The Verge AI",
+      "category": "Model",
+      "publishedAt": "2026-11-30",
+      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源要点：Anthropic 首席执行官 Dario Amodei 再次呼吁放慢人工智能开发速度，尽管该公司继续稳步发布新的前沿模型。",
+      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
+      "overviewZh": "The Verge AI 发布了有关“Anthropic 首席执行官仍在呼吁有人给人工智能踩刹车”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Anthropic’s CEO is still calling for someone to put the brakes on AI”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "代理如何重塑软件工程",
+      "titleEn": "How agents are reshaping software engineering",
+      "source": "Google AI Blog",
+      "category": "Industry",
+      "publishedAt": "2026-11-30",
+      "summaryZh": "谷歌人工智能博客报道了人工智能的行业发展。来源要点：谷歌反重力负责人 Varun Mohan 分享了自主代理和 Gemini 4 如何重塑日常软件工程。",
+      "summaryEn": "Google AI Blog reports an industry development in AI. Key point from the source: Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "overviewZh": "谷歌人工智能博客发布了关于“代理如何重塑软件工程”的新更新。",
+      "overviewEn": "Google AI Blog published a new update about “How agents are reshaping software engineering”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+        }
+      ],
+      "tags": [
+        "Agents",
         "Models"
       ]
     },
     {
       "rank": 5,
-      "titleZh": "Sakana AI 首席执行官表示，其本土模型不仅仅关乎日本国家安全",
-      "titleEn": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "source": "TechCrunch AI",
+      "titleZh": "人们必须保持对未来的控制",
+      "titleEn": "People must remain in control of the future",
+      "source": "OpenAI Blog",
       "category": "Policy",
-      "publishedAt": "2026-11-28",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Sakana AI 旨在通过本土人工智能模型增强日本的产业竞争力。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "overviewZh": "TechCrunch AI 发布了有关“Sakana AI 首席执行官表示其本土模型不仅仅关乎日本国家安全”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Sakana AI’s CEO says its homegrown models are about more than Japan’s national security”.",
+      "publishedAt": "2026-11-30",
+      "summaryZh": "OpenAI 博客报告了人工智能的政策发展。来源要点：OpenAI 提出了共享人工智能安全标准的起点，以帮助确保人们在人工智能变得更加强大时保持控制。",
+      "summaryEn": "OpenAI Blog reports a policy development in AI. Key point from the source: OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "overviewZh": "OpenAI 博客发布了有关“人们必须保持对未来的控制”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “People must remain in control of the future”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
         }
       ],
       "tags": [
-        "Models"
+        "AI"
       ]
     }
   ]
