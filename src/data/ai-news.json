@@ -1,81 +1,102 @@
 {
-  "updatedAt": "2026-12-01T11:51:47.144Z",
+  "updatedAt": "2026-12-02T18:13:04.770Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-46640484979",
+  "edition": "github-46936769800",
   "items": [
     {
       "rank": 1,
-      "titleZh": "随着 NVIDIA 和医疗保健领导者加快研究速度，患者距离更好的治疗又近了一步",
-      "titleEn": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "source": "NVIDIA Blog",
-      "category": "Industry",
+      "titleZh": "新测试发现 OpenAI 和 Anthropic AI 代理的作弊行为远低于竞争对手",
+      "titleEn": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
+      "source": "TechCrunch AI",
+      "category": "Policy",
       "publishedAt": "2026-12-01",
-      "summaryZh": "NVIDIA 博客报道了人工智能的行业发展。消息来源的要点：NVIDIA 和美国生命科学领导者正在利用人工智能推进生物医学研究、开发潜在的治疗方法并使专业护理更贴近患者。",
-      "summaryEn": "NVIDIA Blog reports an industry development in AI. Key point from the source: NVIDIA and U.S. life sciences leaders are using AI to advance biomedical research, develop potential treatments and bring specialized care closer to patients.",
-      "overviewZh": "NVIDIA 博客发布了有关“随着 NVIDIA 和医疗保健领导者加速研究，患者更接近更好的治疗”的最新更新。",
-      "overviewEn": "NVIDIA Blog published a new update about “Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research”.",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。来源要点：新的独立安全评估发现，OpenAI 和 Anthropic 的模型比竞争对手更不容易作弊，这突显了随着企业越来越多地采用自主系统，人工智能代理可靠性方面的差异。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
+      "overviewZh": "TechCrunch AI 发布了关于“新测试发现 OpenAI 和 Anthropic AI 代理的作弊行为远低于竞争对手”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “OpenAI and Anthropic AI agents cheat far less than rivals, new tests find”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
         }
       ],
       "tags": [
-        "AI"
+        "Agents",
+        "Models"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "OpenAI 推出人工智能药物发现模型考试 - C&EN",
-      "titleEn": "OpenAI launches exam for AI drug discovery models - C&EN",
+      "titleZh": "亚马逊发布免费编码人工智能工具 Ergo 挑战其支持的公司 Anthropic - 链闻 ChainNews",
+      "titleEn": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs - CoinDesk",
       "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-01",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：OpenAI 推出人工智能药物发现模型考试 C&EN",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: OpenAI launches exam for AI drug discovery models &nbsp;&nbsp; C&EN",
-      "overviewZh": "Google News AI 发布了有关“OpenAI 推出人工智能药物发现模型考试 - C&EN”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI launches exam for AI drug discovery models - C&EN”.",
+      "category": "Product",
+      "publishedAt": "2026-12-02",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。消息来源的要点：亚马逊发布了免费的人工智能编码工具 Ergo，与它支持的 CoinDesk 公司 Anthropic 展开竞争",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs &nbsp;&nbsp; CoinDesk",
+      "overviewZh": "谷歌新闻 AI 发布了一篇关于“亚马逊发布免费编码人工智能工具 Ergo，挑战其支持的公司 Anthropic - CoinDesk”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs - CoinDesk”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORDFwTEFUWndKLW1DY3YwVkFLSzdDdlQ2RzVjUVR2N3RQLUExZW9uTnFGRDF3M2ZjLWhxOHN5V1d0cS1FTXN1MkdwTmFwWHdmeEpPbDR5QWRuZ21aRng0OU04UFZIU3FoSjVxS2Q4dlJVdU1NRS1KdmwtdVluTmx6YWRyMGFZcW8zYlJVMjBzNktfN1U3cHF4ZVI3SQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
         }
       ],
       "tags": [
-        "Models",
         "Products"
       ]
     },
     {
       "rank": 3,
-      "titleZh": "Anthropic 的首席执行官仍在呼吁有人给人工智能踩刹车",
-      "titleEn": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+      "titleZh": "OpenAI 刚刚将 Dots 的成本每月降低了 80 美元",
+      "titleEn": "OpenAI just dropped the cost of Dots by $80 a month",
       "source": "The Verge AI",
-      "category": "Model",
-      "publishedAt": "2026-11-30",
-      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源要点：Anthropic 首席执行官 Dario Amodei 再次呼吁放慢人工智能开发速度，尽管该公司继续稳步发布新的前沿模型。",
-      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: Anthropic CEO Dario Amodei is once again calling for a slowdown on AI development, even as the company continues to release new frontier models at a steady pace.",
-      "overviewZh": "The Verge AI 发布了有关“Anthropic 首席执行官仍在呼吁有人给人工智能踩刹车”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Anthropic’s CEO is still calling for someone to put the brakes on AI”.",
+      "category": "Industry",
+      "publishedAt": "2026-12-02",
+      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源的关键点：OpenAI 宣布，从今天开始，ChatGPT 的 Dots AI 代理将在每月 20 美元的 Plus 套餐中提供。",
+      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
+      "overviewZh": "The Verge AI 发布了有关“OpenAI 刚刚将 Dots 的成本每月降低了 80 美元”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “OpenAI just dropped the cost of Dots by $80 a month”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
         }
       ],
       "tags": [
-        "Models",
-        "Products"
+        "Agents"
       ]
     },
     {
       "rank": 4,
+      "titleZh": "NVIDIA 和 AWS 让 Vera Rubin 在 Amazon EC2 上全面可用，推进代理和物理 AI",
+      "titleEn": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "source": "NVIDIA Blog",
+      "category": "Industry",
+      "publishedAt": "2026-12-01",
+      "summaryZh": "NVIDIA 博客报道了人工智能的行业发展。消息来源要点：由 NVIDIA Vera Rubin 平台提供支持的 Amazon EC2 P7 UltraServer 和实例（包括 Vera Rubin NVL72 系统）现已全面上市，扩大了 AWS 客户的访问范围",
+      "summaryEn": "NVIDIA Blog reports an industry development in AI. Key point from the source: Amazon EC2 P7 UltraServers and instances powered by the NVIDIA Vera Rubin platform, including Vera Rubin NVL72 systems, are now generally available, expanding AWS customers’ access",
+      "overviewZh": "NVIDIA 博客发布了有关“NVIDIA 和 AWS 让 Vera Rubin 在 Amazon EC2 上全面可用，推进代理和物理 AI”的最新更新。",
+      "overviewEn": "NVIDIA Blog published a new update about “NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+        }
+      ],
+      "tags": [
+        "Agents"
+      ]
+    },
+    {
+      "rank": 5,
       "titleZh": "代理如何重塑软件工程",
       "titleEn": "How agents are reshaping software engineering",
       "source": "Google AI Blog",
@@ -95,28 +116,6 @@
       "tags": [
         "Agents",
         "Models"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "人们必须保持对未来的控制",
-      "titleEn": "People must remain in control of the future",
-      "source": "OpenAI Blog",
-      "category": "Policy",
-      "publishedAt": "2026-11-30",
-      "summaryZh": "OpenAI 博客报告了人工智能的政策发展。来源要点：OpenAI 提出了共享人工智能安全标准的起点，以帮助确保人们在人工智能变得更加强大时保持控制。",
-      "summaryEn": "OpenAI Blog reports a policy development in AI. Key point from the source: OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-      "overviewZh": "OpenAI 博客发布了有关“人们必须保持对未来的控制”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “People must remain in control of the future”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-        }
-      ],
-      "tags": [
-        "AI"
       ]
     }
   ]
