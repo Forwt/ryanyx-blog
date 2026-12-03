@@ -1,50 +1,49 @@
 {
-  "updatedAt": "2026-12-02T18:13:04.770Z",
+  "updatedAt": "2026-12-03T22:06:51.613Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-46936769800",
+  "edition": "github-47213871689",
   "items": [
     {
       "rank": 1,
-      "titleZh": "新测试发现 OpenAI 和 Anthropic AI 代理的作弊行为远低于竞争对手",
-      "titleEn": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-01",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。来源要点：新的独立安全评估发现，OpenAI 和 Anthropic 的模型比竞争对手更不容易作弊，这突显了随着企业越来越多地采用自主系统，人工智能代理可靠性方面的差异。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.",
-      "overviewZh": "TechCrunch AI 发布了关于“新测试发现 OpenAI 和 Anthropic AI 代理的作弊行为远低于竞争对手”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “OpenAI and Anthropic AI agents cheat far less than rivals, new tests find”.",
+      "titleZh": "在 Gemini API 中引入对话中指令",
+      "titleEn": "Introducing mid-conversation instructions in the Gemini API",
+      "source": "Google AI Blog",
+      "category": "Product",
+      "publishedAt": "2026-12-03",
+      "summaryZh": "谷歌人工智能博客报道了人工智能产品的开发。来源要点：在对话中更新系统指令和工具，同时保留提示缓存。",
+      "summaryEn": "Google AI Blog reports a product development in AI. Key point from the source: Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "overviewZh": "Google AI 博客发布了有关“在 Gemini API 中引入对话中指令”的新更新。",
+      "overviewEn": "Google AI Blog published a new update about “Introducing mid-conversation instructions in the Gemini API”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
         }
       ],
       "tags": [
-        "Agents",
         "Models"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "亚马逊发布免费编码人工智能工具 Ergo 挑战其支持的公司 Anthropic - 链闻 ChainNews",
-      "titleEn": "Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs - CoinDesk",
-      "source": "Google News AI",
+      "titleZh": "谷歌推出新游戏制作工具，可与人工智能“共同创造”",
+      "titleEn": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "source": "The Verge AI",
       "category": "Product",
-      "publishedAt": "2026-12-02",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。消息来源的要点：亚马逊发布了免费的人工智能编码工具 Ergo，与它支持的 CoinDesk 公司 Anthropic 展开竞争",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs &nbsp;&nbsp; CoinDesk",
-      "overviewZh": "谷歌新闻 AI 发布了一篇关于“亚马逊发布免费编码人工智能工具 Ergo，挑战其支持的公司 Anthropic - CoinDesk”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Amazon releases free coding AI tool Ergo that takes on Anthropic, a company it backs - CoinDesk”.",
+      "publishedAt": "2026-12-03",
+      "summaryZh": "The Verge AI 报道了人工智能领域的产品开发。消息来源的关键点：根据一篇博客文章，谷歌宣布推出一款名为 Pillowfort 的新实验性人工智能游戏制作工具，该工具旨在“与人工智能共同创造”。",
+      "summaryEn": "The Verge AI reports a product development in AI. Key point from the source: Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post.",
+      "overviewZh": "The Verge AI 发布了有关“谷歌有一个新的游戏制作工具，可以与人工智能‘共同创造’”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Google has a new game-making tool for ‘co-creation’ with AI”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ1NEXzRQcmU1YmhnRmRudEJqamhWS2ZzQVI2anpWalExdW9VT1ZGQ2VKS0tGeWhsQmRLeWNRcWRhRVEtS3BVd1pYZEpISVhwTkdlc29taXFYd25XeVdxZVZSSVlIYjFiU0dtWEg3MzluZW1ZclVNUGhielNJRWlDTk13LWNpUlRQWGtiUXhFM2htdXZ4S1VCQXFuYmxSS3ZiR2M3Tk96b1E2RURiZnF5Rk5mRGFmMnIwY2lRUGtTY2dzODZJTlE?oc=5"
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
         }
       ],
       "tags": [
@@ -53,20 +52,42 @@
     },
     {
       "rank": 3,
-      "titleZh": "OpenAI 刚刚将 Dots 的成本每月降低了 80 美元",
-      "titleEn": "OpenAI just dropped the cost of Dots by $80 a month",
-      "source": "The Verge AI",
-      "category": "Industry",
-      "publishedAt": "2026-12-02",
-      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源的关键点：OpenAI 宣布，从今天开始，ChatGPT 的 Dots AI 代理将在每月 20 美元的 Plus 套餐中提供。",
-      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced.",
-      "overviewZh": "The Verge AI 发布了有关“OpenAI 刚刚将 Dots 的成本每月降低了 80 美元”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “OpenAI just dropped the cost of Dots by $80 a month”.",
+      "titleZh": "随着全球人工智能安全担忧加剧，中国 DeepSeek 对开源模型设置限制 - 路透中文网",
+      "titleEn": "China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-03",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：随着全球人工智能安全担忧加剧，中国 DeepSeek 对开源模型设置限制 路透社",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: China's DeepSeek sets limits on open-source models as global AI safety fears mount &nbsp;&nbsp; Reuters",
+      "overviewZh": "谷歌新闻 AI 发布了有关“随着全球人工智能安全担忧加剧，中国 DeepSeek 对开源模型设置限制 - 路透社”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “China's DeepSeek sets limits on open-source models as global AI safety fears mount - Reuters”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign"
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYlBMWFZvMG5pb1R0RUFWdUhVaUk0dnpjcUZWcFJVeHowNDVPOXUyeU1aSTVoc0V0RWxWMGNXOThQeDlFTUxqSjdyTlc1aW1JTlpBQy13WnNkWkR5OVlHNzZITE9NVXhMd2pfYzZXdXFVQjZyRXoybDdqMnV4SndPdjFxSXJSNVN1V3ZuZzdneU1IZGtUMS1RNHRWTGRjdDNwaVhVVjlXQVBBQVNRVEVLcEc1M0VodlI5RnJSalY2S2xNc2NNQ3lZ?oc=5"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "红杉资本、Index 和 Bessemer 支持 Ora 的 7500 万美元赌注，让网络为 AI 代理做好准备",
+      "titleEn": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "source": "TechCrunch AI",
+      "category": "Product",
+      "publishedAt": "2026-12-02",
+      "summaryZh": "TechCrunch AI 报道了人工智能的产品开发。消息来源要点：Ora 在成立仅 6 个月后估值就达到 4.35 亿美元，目前正在与 Google、Anthropic 和 OpenAI 合作进行人工智能代理研究。",
+      "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "overviewZh": "TechCrunch AI 发布了有关“红杉、Index 和 Bessemer 支持 Ora 7500 万美元赌注，让网络为人工智能代理做好准备”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
         }
       ],
       "tags": [
@@ -74,7 +95,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "titleZh": "NVIDIA 和 AWS 让 Vera Rubin 在 Amazon EC2 上全面可用，推进代理和物理 AI",
       "titleEn": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "source": "NVIDIA Blog",
@@ -93,29 +114,6 @@
       ],
       "tags": [
         "Agents"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "代理如何重塑软件工程",
-      "titleEn": "How agents are reshaping software engineering",
-      "source": "Google AI Blog",
-      "category": "Industry",
-      "publishedAt": "2026-11-30",
-      "summaryZh": "谷歌人工智能博客报道了人工智能的行业发展。来源要点：谷歌反重力负责人 Varun Mohan 分享了自主代理和 Gemini 4 如何重塑日常软件工程。",
-      "summaryEn": "Google AI Blog reports an industry development in AI. Key point from the source: Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
-      "overviewZh": "谷歌人工智能博客发布了关于“代理如何重塑软件工程”的新更新。",
-      "overviewEn": "Google AI Blog published a new update about “How agents are reshaping software engineering”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
-        }
-      ],
-      "tags": [
-        "Agents",
-        "Models"
       ]
     }
   ]
