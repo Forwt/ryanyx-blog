@@ -1,38 +1,13 @@
 {
-  "updatedAt": "2026-12-04T11:32:18.653Z",
+  "updatedAt": "2026-12-05T04:22:30.512Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-47326077368",
+  "edition": "github-47478273304",
   "items": [
     {
       "rank": 1,
-      "titleZh": "AWS 推出用于编码和代理 AI 的开放式 Amazon Ergo 模型 - GovCon Wire",
-      "titleEn": "AWS Launches Open Weight Amazon Ergo Model for Coding, Agentic AI - GovCon Wire",
-      "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-04",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：AWS 推出开放式重量 Amazon Ergo 模型用于编码、Agentic AI GovCon Wire",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: AWS Launches Open Weight Amazon Ergo Model for Coding, Agentic AI &nbsp;&nbsp; GovCon Wire",
-      "overviewZh": "Google News AI 发布了有关“AWS 推出用于编码、Agentic AI - GovCon Wire 的开放式权重 Amazon Ergo 模型”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “AWS Launches Open Weight Amazon Ergo Model for Coding, Agentic AI - GovCon Wire”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXB3d0NRNzZtZnY5WnRaR1dtVElXdjdyYWh5clZPcFdGUkJUWjZmV0tnSFZlejFORVBOTGc1cURKMFpjSllpejBMajNGNmtlYXdvMzRlN1JxQUpiaEJfSzQxM3EzMTA5cThXajJkam9Ta0dROWQxYUZiSG5UUWt0X3NGa2IxeVV3THhmOUdWMGNpdw?oc=5"
-        }
-      ],
-      "tags": [
-        "Agents",
-        "Models",
-        "Products",
-        "Open source"
-      ]
-    },
-    {
-      "rank": 2,
       "titleZh": "在 Gemini API 中引入对话中指令",
       "titleEn": "Introducing mid-conversation instructions in the Gemini API",
       "source": "Google AI Blog",
@@ -54,21 +29,21 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "为了安全起见，DeepSeek 可能会保持其最强大的人工智能模型闭源",
-      "titleEn": "DeepSeek may keep its most powerful AI models closed-source for safety",
-      "source": "Hacker News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-04",
-      "summaryZh": "Hacker News AI 报道了人工智能的政策发展。来源要点： 文章网址：https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-lated-source-safety 评论网址：https://news.ycombinator.com/ite",
-      "summaryEn": "Hacker News AI reports a policy development in AI. Key point from the source: Article URL: https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety Comments URL: https://news.ycombinator.com/ite",
-      "overviewZh": "Hacker News AI 发布了有关“为了安全起见，DeepSeek 可能会保持其最强大的 AI 模型闭源”的最新更新。",
-      "overviewEn": "Hacker News AI published a new update about “DeepSeek may keep its most powerful AI models closed-source for safety”.",
+      "rank": 2,
+      "titleZh": "据报道 OpenAI 年化收入徘徊在 $50B",
+      "titleEn": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "publishedAt": "2026-12-05",
+      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：据报道，该季度收入停滞不前，但该公司表示，其两款新的前沿模型也存在计费问题，广告收入可能正在改善。",
+      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "overviewZh": "TechCrunch AI 发布了有关“据报道 OpenAI 的年化收入徘徊在 50B 美元”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “OpenAI’s annualized revenue reportedly hovers at $50B”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.scmp.com/tech/tech-trends/article/3376814/deepseek-may-keep-its-most-powerful-ai-models-closed-source-safety"
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         }
       ],
       "tags": [
@@ -76,7 +51,51 @@
       ]
     },
     {
+      "rank": 3,
+      "titleZh": "F5 将以 7 亿美元收购人工智能代理安全专家 Zenity - SiliconANGLE",
+      "titleEn": "F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-04",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：F5 以 7 亿美元收购人工智能代理安全专家 Zenity SiliconANGLE",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: F5 to acquire AI agent security specialist Zenity for $700M &nbsp;&nbsp; SiliconANGLE",
+      "overviewZh": "Google News AI 发布了有关“F5 以 7 亿美元收购人工智能代理安全专家 Zenity - SiliconANGLE”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5"
+        }
+      ],
+      "tags": [
+        "Agents"
+      ]
+    },
+    {
       "rank": 4,
+      "titleZh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
+      "titleEn": "Sierra completes 3 months of work in 2 days with Codex",
+      "source": "OpenAI Blog",
+      "category": "Industry",
+      "publishedAt": "2026-12-04",
+      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工找到答案、准备会议、发布代码等。",
+      "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "overviewZh": "OpenAI 博客发布了有关“Sierra 使用 Codex 在 2 天内完成了 3 个月的工作”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “Sierra completes 3 months of work in 2 days with Codex”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+        }
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "rank": 5,
       "titleZh": "谷歌推出新游戏制作工具，可与人工智能“共同创造”",
       "titleEn": "Google has a new game-making tool for ‘co-creation’ with AI",
       "source": "The Verge AI",
@@ -95,29 +114,6 @@
       ],
       "tags": [
         "Products"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "一名试图窃取代币的自主人工智能黑客陷入困惑",
-      "titleEn": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "source": "TechCrunch AI",
-      "category": "Model",
-      "publishedAt": "2026-12-02",
-      "summaryZh": "TechCrunch AI 报道了人工智能的模型开发。消息来源的要点：针对 Perplexity 的网络攻击是使用名为 Cairn 的开源工具进行的，类似于广泛使用的 Artex 黑客工具。",
-      "summaryEn": "TechCrunch AI reports a model development in AI. Key point from the source: The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "overviewZh": "TechCrunch AI 发布了有关“Perplexity 发现一名自主 AI 黑客试图窃取代币”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Perplexity caught an autonomous AI hacker trying to steal tokens”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-        }
-      ],
-      "tags": [
-        "Products",
-        "Open source"
       ]
     }
   ]
