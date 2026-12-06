@@ -1,13 +1,79 @@
 {
-  "updatedAt": "2026-12-05T04:22:30.512Z",
+  "updatedAt": "2026-12-06T03:57:04.461Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-47478273304",
+  "edition": "github-47605764319",
   "items": [
     {
       "rank": 1,
+      "titleZh": "米斯特拉尔碰撞动力学 (Crashtral)：物理基础模型 - mastral.ai",
+      "titleEn": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-05",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：米斯特拉尔碰撞动力学 (Crashtral)：物理基础模型    milstra.ai",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Mistral Crash Dynamics (Crashtral): physics foundation model &nbsp;&nbsp; mistral.ai",
+      "overviewZh": "谷歌新闻 AI 发布了有关“米斯特拉尔碰撞动力学（Crashtral）：物理基础模型——mistral.ai”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "OpenAI 和 Anthropic 表示新发现的加密漏洞“并不是直接威胁”",
+      "titleEn": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-05",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。来源要点：OpenAI 和 Anthropic 发布了一份联合声明，讨论了最近的研究，这些研究显然引起了联邦安全机构的警惕。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "overviewZh": "TechCrunch AI 发布了有关“OpenAI 和 Anthropic 表示新发现的加密漏洞‘并非直接威胁’”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        }
+      ],
+      "tags": [
+        "Products"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "OpenAI 和 Anthropic 发现互联网密码学的“弱点”",
+      "titleEn": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "source": "The Verge AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-05",
+      "summaryZh": "The Verge AI 报道了人工智能领域的政策发展。消息来源要点：OpenAI 和 Anthropic 发布了一份联合声明，称他们已分别发现了构成互联网安全基础的密码学的弱点。",
+      "summaryEn": "The Verge AI reports a policy development in AI. Key point from the source: OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
+      "overviewZh": "The Verge AI 发布了有关“OpenAI 和 Anthropic 发现互联网密码学‘弱点’”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “OpenAI and Anthropic found ‘weaknesses’ in internet cryptography”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+        }
+      ],
+      "tags": [
+        "Products"
+      ]
+    },
+    {
+      "rank": 4,
       "titleZh": "在 Gemini API 中引入对话中指令",
       "titleEn": "Introducing mid-conversation instructions in the Gemini API",
       "source": "Google AI Blog",
@@ -29,87 +95,21 @@
       ]
     },
     {
-      "rank": 2,
-      "titleZh": "据报道 OpenAI 年化收入徘徊在 $50B",
-      "titleEn": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "publishedAt": "2026-12-05",
-      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：据报道，该季度收入停滞不前，但该公司表示，其两款新的前沿模型也存在计费问题，广告收入可能正在改善。",
-      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "overviewZh": "TechCrunch AI 发布了有关“据报道 OpenAI 的年化收入徘徊在 50B 美元”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “OpenAI’s annualized revenue reportedly hovers at $50B”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "F5 将以 7 亿美元收购人工智能代理安全专家 Zenity - SiliconANGLE",
-      "titleEn": "F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE",
-      "source": "Google News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-04",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：F5 以 7 亿美元收购人工智能代理安全专家 Zenity SiliconANGLE",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: F5 to acquire AI agent security specialist Zenity for $700M &nbsp;&nbsp; SiliconANGLE",
-      "overviewZh": "Google News AI 发布了有关“F5 以 7 亿美元收购人工智能代理安全专家 Zenity - SiliconANGLE”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “F5 to acquire AI agent security specialist Zenity for $700M - SiliconANGLE”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOek1FWUlzV3JrRFRDNzB3UVBsY1JKeU1SSWhxQ1pmZ0ZjVTM4VjNGODBxa1BVUVRKMXRfN1czU2t0UXRrS1NzQzhrTmc4eXNSUHdlbk11N25kdnM1OUFoLUxib2htQkxYclUyZW9yWE1jZDJUNE5DcXBYbXRHeGFfSTZOd19pdk03TzVfU05Wd3JxMUd1WWs0czJhdw?oc=5"
-        }
-      ],
-      "tags": [
-        "Agents"
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "Sierra 在 2 天内完成了 Codex 3 个月的工作",
-      "titleEn": "Sierra completes 3 months of work in 2 days with Codex",
-      "source": "OpenAI Blog",
-      "category": "Industry",
-      "publishedAt": "2026-12-04",
-      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：Sierra 使用 Codex 构建和扩展内部 AI 平台，帮助员工找到答案、准备会议、发布代码等。",
-      "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "overviewZh": "OpenAI 博客发布了有关“Sierra 使用 Codex 在 2 天内完成了 3 个月的工作”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “Sierra completes 3 months of work in 2 days with Codex”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
-        }
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "谷歌推出新游戏制作工具，可与人工智能“共同创造”",
-      "titleEn": "Google has a new game-making tool for ‘co-creation’ with AI",
-      "source": "The Verge AI",
+      "titleZh": "DeepMind 发布由人工智能生成的 28,000 篇数学论文的精益形式化",
+      "titleEn": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
+      "source": "Hacker News AI",
       "category": "Product",
-      "publishedAt": "2026-12-03",
-      "summaryZh": "The Verge AI 报道了人工智能领域的产品开发。消息来源的关键点：根据一篇博客文章，谷歌宣布推出一款名为 Pillowfort 的新实验性人工智能游戏制作工具，该工具旨在“与人工智能共同创造”。",
-      "summaryEn": "The Verge AI reports a product development in AI. Key point from the source: Google is announcing a new experimental AI game-making tool called Pillowfort that's designed for \"co-creation with AI,\" according to a blog post.",
-      "overviewZh": "The Verge AI 发布了有关“谷歌有一个新的游戏制作工具，可以与人工智能‘共同创造’”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Google has a new game-making tool for ‘co-creation’ with AI”.",
+      "publishedAt": "2026-12-05",
+      "summaryZh": "Hacker News AI 报道了人工智能的产品开发。来源要点：文章网址：https://officechai.com/ai/google-deepmind-releases-ai- generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/ 评论网址：https://news.ycombi",
+      "summaryEn": "Hacker News AI reports a product development in AI. Key point from the source: Article URL: https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/ Comments URL: https://news.ycombi",
+      "overviewZh": "Hacker News AI 发布了有关“DeepMind 发布 28,000 篇数学论文的 AI 生成精益形式化”的最新更新。",
+      "overviewEn": "Hacker News AI published a new update about “DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+          "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
         }
       ],
       "tags": [
