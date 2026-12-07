@@ -1,31 +1,31 @@
 {
-  "updatedAt": "2026-12-06T03:57:04.461Z",
+  "updatedAt": "2026-12-07T04:16:46.323Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-47605764319",
+  "edition": "github-47748114259",
   "items": [
     {
       "rank": 1,
-      "titleZh": "米斯特拉尔碰撞动力学 (Crashtral)：物理基础模型 - mastral.ai",
-      "titleEn": "Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai",
+      "titleZh": "OpenAI 将推出第一家快闪店推广 AI 助手 Dots - 韩国先驱报",
+      "titleEn": "OpenAI to launch 1st pop-up store to promote AI assistant Dots - The Korea Herald",
       "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-05",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：米斯特拉尔碰撞动力学 (Crashtral)：物理基础模型    milstra.ai",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Mistral Crash Dynamics (Crashtral): physics foundation model &nbsp;&nbsp; mistral.ai",
-      "overviewZh": "谷歌新闻 AI 发布了有关“米斯特拉尔碰撞动力学（Crashtral）：物理基础模型——mistral.ai”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Mistral Crash Dynamics (Crashtral): physics foundation model - mistral.ai”.",
+      "category": "Product",
+      "publishedAt": "2026-12-07",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 将推出第一家快闪店来推广 AI 助手 Dots 韩国先驱报",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI to launch 1st pop-up store to promote AI assistant Dots &nbsp;&nbsp; The Korea Herald",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 将推出第一家快闪店以推广 AI 助手 Dots - 韩国先驱报”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI to launch 1st pop-up store to promote AI assistant Dots - The Korea Herald”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBycUVtb0F2UElBdW1PVUR2aW5RTUR4RF9lWHJER1F3azNkR0YzZmtFTVMtamdpZmd4aHUwdFUwY3ZJcHN5Tzc2NHVZQlFKcko2RS0wa0FuTQ?oc=5"
         }
       ],
       "tags": [
-        "Models"
+        "Products"
       ]
     },
     {
@@ -74,46 +74,46 @@
     },
     {
       "rank": 4,
-      "titleZh": "在 Gemini API 中引入对话中指令",
-      "titleEn": "Introducing mid-conversation instructions in the Gemini API",
-      "source": "Google AI Blog",
-      "category": "Product",
-      "publishedAt": "2026-12-03",
-      "summaryZh": "谷歌人工智能博客报道了人工智能产品的开发。来源要点：在对话中更新系统指令和工具，同时保留提示缓存。",
-      "summaryEn": "Google AI Blog reports a product development in AI. Key point from the source: Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "overviewZh": "Google AI 博客发布了有关“在 Gemini API 中引入对话中指令”的新更新。",
-      "overviewEn": "Google AI Blog published a new update about “Introducing mid-conversation instructions in the Gemini API”.",
+      "titleZh": "扩大加州公务员的人工智能使用范围",
+      "titleEn": "Expanding AI access for California’s public servants",
+      "source": "OpenAI Blog",
+      "category": "Business",
+      "publishedAt": "2026-12-04",
+      "summaryZh": "OpenAI 博客报道了人工智能领域的业务发展。来源要点：符合条件的加州和地方机构可以获得 ChatGPT Enterprise，每个用户无需支付月平台费，并且使用费可享受 50% 的折扣。",
+      "summaryEn": "OpenAI Blog reports a business development in AI. Key point from the source: Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
+      "overviewZh": "OpenAI 博客发布了有关“扩大加州公务员的人工智能使用范围”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “Expanding AI access for California’s public servants”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
         }
       ],
       "tags": [
-        "Models"
+        "AI"
       ]
     },
     {
       "rank": 5,
-      "titleZh": "DeepMind 发布由人工智能生成的 28,000 篇数学论文的精益形式化",
-      "titleEn": "DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers",
-      "source": "Hacker News AI",
-      "category": "Product",
-      "publishedAt": "2026-12-05",
-      "summaryZh": "Hacker News AI 报道了人工智能的产品开发。来源要点：文章网址：https://officechai.com/ai/google-deepmind-releases-ai- generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/ 评论网址：https://news.ycombi",
-      "summaryEn": "Hacker News AI reports a product development in AI. Key point from the source: Article URL: https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/ Comments URL: https://news.ycombi",
-      "overviewZh": "Hacker News AI 发布了有关“DeepMind 发布 28,000 篇数学论文的 AI 生成精益形式化”的最新更新。",
-      "overviewEn": "Hacker News AI published a new update about “DeepMind Releases AI-Generated Lean Formalizations of 28,000 Math Papers”.",
+      "titleZh": "Ash：专为边缘构建的领先物理 AI 模型",
+      "titleEn": "Ash: a leading Physical AI model built for the edge",
+      "source": "Hugging Face Blog",
+      "category": "Model",
+      "publishedAt": "2026-12-04",
+      "summaryZh": "Hugging Face Blog 报道了人工智能模型的开发。来源要点：该报告重点关注 Ash：为边缘构建的领先物理 AI 模型。",
+      "summaryEn": "Hugging Face Blog reports a model development in AI. Key point from the source: The report focuses on Ash: a leading Physical AI model built for the edge.",
+      "overviewZh": "Hugging Face 博客发布了有关“Ash：为边缘构建的领先物理 AI 模型”的最新更新。",
+      "overviewEn": "Hugging Face Blog published a new update about “Ash: a leading Physical AI model built for the edge”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://officechai.com/ai/google-deepmind-releases-ai-generated-lean-formalizations-of-nearly-28000-math-and-computer-science-papers/"
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
         }
       ],
       "tags": [
-        "Products"
+        "Models"
       ]
     }
   ]
