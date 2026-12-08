@@ -1,27 +1,27 @@
 {
-  "updatedAt": "2026-12-07T04:16:46.323Z",
+  "updatedAt": "2026-12-08T08:11:56.672Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-47748114259",
+  "edition": "github-48017287143",
   "items": [
     {
       "rank": 1,
-      "titleZh": "OpenAI 将推出第一家快闪店推广 AI 助手 Dots - 韩国先驱报",
-      "titleEn": "OpenAI to launch 1st pop-up store to promote AI assistant Dots - The Korea Herald",
+      "titleZh": "斯克里普斯健康试点人工智能工具旨在协助护士 - FOX 5 San Diego 和 KUSI News",
+      "titleEn": "Scripps Health piloting artificial intelligence tool aimed at assisting nurses - FOX 5 San Diego & KUSI News",
       "source": "Google News AI",
       "category": "Product",
-      "publishedAt": "2026-12-07",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 将推出第一家快闪店来推广 AI 助手 Dots 韩国先驱报",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI to launch 1st pop-up store to promote AI assistant Dots &nbsp;&nbsp; The Korea Herald",
-      "overviewZh": "Google News AI 发布了有关“OpenAI 将推出第一家快闪店以推广 AI 助手 Dots - 韩国先驱报”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI to launch 1st pop-up store to promote AI assistant Dots - The Korea Herald”.",
+      "publishedAt": "2026-12-08",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：Scripps Health 试点人工智能工具旨在协助护士 FOX 5 San Diego 和 KUSI News",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: Scripps Health piloting artificial intelligence tool aimed at assisting nurses &nbsp;&nbsp; FOX 5 San Diego & KUSI News",
+      "overviewZh": "Google News AI 发布了有关“Scripps Health 试点旨在协助护士的人工智能工具 - FOX 5 San Diego 和 KUSI News”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Scripps Health piloting artificial intelligence tool aimed at assisting nurses - FOX 5 San Diego & KUSI News”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBycUVtb0F2UElBdW1PVUR2aW5RTUR4RF9lWHJER1F3azNkR0YzZmtFTVMtamdpZmd4aHUwdFUwY3ZJcHN5Tzc2NHVZQlFKcko2RS0wa0FuTQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OTDNpbmpVZHcyTVIzU2JoVW05eDY2LWE3T1NldnJrMkJZQmt6NGJsU0R5a2JzUXhpeGY4eFl1QXVpZUN1RXFIelhfblpSOWNMb3VENnlvRGRSbFh1cDhmWUM1b2F2T3NsWUNSRWYzQWNsT0xn0gF6QVVfeXFMTnQtMldySGZoV3d5QW5mY1hPelp3ZVNXS2t6RkR0TUJfa19nazN0WjVYdWpTY2JMYmEtcEphYUg4QWh3NlRaZ2F2UF9uM3VsaVd3aGlhWk5ObVVrT3lab3lZQmxrc1ZKZ3ZLbFhGTjhwX1hsRGhxMEhFRFE?oc=5"
         }
       ],
       "tags": [
@@ -30,24 +30,26 @@
     },
     {
       "rank": 2,
-      "titleZh": "OpenAI 和 Anthropic 表示新发现的加密漏洞“并不是直接威胁”",
-      "titleEn": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "titleZh": "Cohere 更新其开源转录模型，推出 Nano 版本",
+      "titleEn": "Cohere updates its open source transcription model, launches a nano version",
       "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-05",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。来源要点：OpenAI 和 Anthropic 发布了一份联合声明，讨论了最近的研究，这些研究显然引起了联邦安全机构的警惕。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "overviewZh": "TechCrunch AI 发布了有关“OpenAI 和 Anthropic 表示新发现的加密漏洞‘并非直接威胁’”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’”.",
+      "category": "Model",
+      "publishedAt": "2026-12-07",
+      "summaryZh": "TechCrunch AI 报道了人工智能的模型开发。来源要点：Cohere的Transcription模型有一个清理语音的模式，适合听写。",
+      "summaryEn": "TechCrunch AI reports a model development in AI. Key point from the source: Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
+      "overviewZh": "TechCrunch AI 发布了有关“Cohere 更新其开源转录模型，推出 Nano 版本”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Cohere updates its open source transcription model, launches a nano version”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
         }
       ],
       "tags": [
-        "Products"
+        "Models",
+        "Products",
+        "Open source"
       ]
     },
     {
@@ -74,46 +76,46 @@
     },
     {
       "rank": 4,
-      "titleZh": "扩大加州公务员的人工智能使用范围",
-      "titleEn": "Expanding AI access for California’s public servants",
-      "source": "OpenAI Blog",
-      "category": "Business",
-      "publishedAt": "2026-12-04",
-      "summaryZh": "OpenAI 博客报道了人工智能领域的业务发展。来源要点：符合条件的加州和地方机构可以获得 ChatGPT Enterprise，每个用户无需支付月平台费，并且使用费可享受 50% 的折扣。",
-      "summaryEn": "OpenAI Blog reports a business development in AI. Key point from the source: Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.",
-      "overviewZh": "OpenAI 博客发布了有关“扩大加州公务员的人工智能使用范围”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “Expanding AI access for California’s public servants”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
-        }
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "Ash：专为边缘构建的领先物理 AI 模型",
-      "titleEn": "Ash: a leading Physical AI model built for the edge",
-      "source": "Hugging Face Blog",
+      "titleZh": "NVIDIA 开放模型邀请研究人员跨领域取得突破",
+      "titleEn": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "source": "NVIDIA Blog",
       "category": "Model",
-      "publishedAt": "2026-12-04",
-      "summaryZh": "Hugging Face Blog 报道了人工智能模型的开发。来源要点：该报告重点关注 Ash：为边缘构建的领先物理 AI 模型。",
-      "summaryEn": "Hugging Face Blog reports a model development in AI. Key point from the source: The report focuses on Ash: a leading Physical AI model built for the edge.",
-      "overviewZh": "Hugging Face 博客发布了有关“Ash：为边缘构建的领先物理 AI 模型”的最新更新。",
-      "overviewEn": "Hugging Face Blog published a new update about “Ash: a leading Physical AI model built for the edge”.",
+      "publishedAt": "2026-12-07",
+      "summaryZh": "NVIDIA 博客报道了人工智能的模型开发。来源要点：研究人员最有能力解决长期困扰其领域的问题。",
+      "summaryEn": "NVIDIA Blog reports a model development in AI. Key point from the source: Researchers are best equipped to solve the problems that have long stumped their fields.",
+      "overviewZh": "NVIDIA 博客发布了有关“NVIDIA 开放模型邀请研究人员跨领域突破”的最新更新。",
+      "overviewEn": "NVIDIA Blog published a new update about “NVIDIA Open Models Invite Researchers to Break Ground Across Fields”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
         }
       ],
       "tags": [
         "Models"
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "最危险的人工智能代理行为不需要攻击者 - 帮助网络安全",
+      "titleEn": "Most risky AI agent behavior needs no attacker - Help Net Security",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-08",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：最危险的 AI 代理行为不需要攻击者 Help Net Security",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Most risky AI agent behavior needs no attacker &nbsp;&nbsp; Help Net Security",
+      "overviewZh": "谷歌新闻人工智能发布了关于“最危险的人工智能代理行为不需要攻击者 - 帮助网络安全”的新更新。",
+      "overviewEn": "Google News AI published a new update about “Most risky AI agent behavior needs no attacker - Help Net Security”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zbHAwMmRkbGRTUmZZcEFETm43WmFNWHF0WnNOMGx5RHBaTGZySEUzdVVEcmtOcVgzSGZidGRSZDhzbnZ6b0ZOSGRURTkzU0VMYkEtR1FpRmtqclltMkdRaDF2QVVOTDlGX3FFSksxNEJlZmxXTHoyQVd3?oc=5"
+        }
+      ],
+      "tags": [
+        "Agents"
       ]
     }
   ]
