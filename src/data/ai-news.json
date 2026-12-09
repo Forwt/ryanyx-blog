@@ -1,95 +1,94 @@
 {
-  "updatedAt": "2026-12-08T08:11:56.672Z",
+  "updatedAt": "2026-12-09T07:40:46.254Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-48017287143",
+  "edition": "github-48254003378",
   "items": [
     {
       "rank": 1,
-      "titleZh": "斯克里普斯健康试点人工智能工具旨在协助护士 - FOX 5 San Diego 和 KUSI News",
-      "titleEn": "Scripps Health piloting artificial intelligence tool aimed at assisting nurses - FOX 5 San Diego & KUSI News",
+      "titleZh": "产品展示：Adversa AI AIDR 平台阻止编码代理损坏，加速开发 - 帮助网",
+      "titleEn": "Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security",
       "source": "Google News AI",
-      "category": "Product",
-      "publishedAt": "2026-12-08",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：Scripps Health 试点人工智能工具旨在协助护士 FOX 5 San Diego 和 KUSI News",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: Scripps Health piloting artificial intelligence tool aimed at assisting nurses &nbsp;&nbsp; FOX 5 San Diego & KUSI News",
-      "overviewZh": "Google News AI 发布了有关“Scripps Health 试点旨在协助护士的人工智能工具 - FOX 5 San Diego 和 KUSI News”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Scripps Health piloting artificial intelligence tool aimed at assisting nurses - FOX 5 San Diego & KUSI News”.",
+      "category": "Policy",
+      "publishedAt": "2026-12-09",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：产品展示：Adversa AI AIDR 平台可阻止编码剂损坏，加速开发    Help Net Security",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development &nbsp;&nbsp; Help Net Security",
+      "overviewZh": "Google News AI 发布了有关“产品展示：Adversa AI AIDR 平台阻止编码代理损坏，加速开发 - Help Net Security”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Product showcase: Adversa AI AIDR platform stops coding agent damage, accelerates development - Help Net Security”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1OTDNpbmpVZHcyTVIzU2JoVW05eDY2LWE3T1NldnJrMkJZQmt6NGJsU0R5a2JzUXhpeGY4eFl1QXVpZUN1RXFIelhfblpSOWNMb3VENnlvRGRSbFh1cDhmWUM1b2F2T3NsWUNSRWYzQWNsT0xn0gF6QVVfeXFMTnQtMldySGZoV3d5QW5mY1hPelp3ZVNXS2t6RkR0TUJfa19nazN0WjVYdWpTY2JMYmEtcEphYUg4QWh3NlRaZ2F2UF9uM3VsaVd3aGlhWk5ObVVrT3lab3lZQmxrc1ZKZ3ZLbFhGTjhwX1hsRGhxMEhFRFE?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdE9ZQmlnSkp1NTN0dkRLenN1X19yN3BjNmkzX0RWakRpLTRqTVk0Ym1DSHV2LUhEQXc1Q2dyU2F3cm96NUQtQTRPaDF6Z0Z3bkJpV2daNXJhdGdrdFNBSUtzaVg0eGdLQUFMM3Rsc3dMRUo3Yzd1X25TeEJJajVJTVNHMGNEMmVxTVdPV2J3?oc=5"
         }
       ],
       "tags": [
+        "Agents",
         "Products"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Cohere 更新其开源转录模型，推出 Nano 版本",
-      "titleEn": "Cohere updates its open source transcription model, launches a nano version",
-      "source": "TechCrunch AI",
-      "category": "Model",
-      "publishedAt": "2026-12-07",
-      "summaryZh": "TechCrunch AI 报道了人工智能的模型开发。来源要点：Cohere的Transcription模型有一个清理语音的模式，适合听写。",
-      "summaryEn": "TechCrunch AI reports a model development in AI. Key point from the source: Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "overviewZh": "TechCrunch AI 发布了有关“Cohere 更新其开源转录模型，推出 Nano 版本”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Cohere updates its open source transcription model, launches a nano version”.",
+      "titleZh": "Anthropic 阻止克劳德参与可能破解加密的网络安全研究",
+      "titleEn": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+      "source": "The Verge AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-08",
+      "summaryZh": "The Verge AI 报道了人工智能领域的政策发展。消息来源的要点：Anthropic 现在将阻止 Claude 开发新的或改进的方法来破解密码学 - 互联网安全的支柱。",
+      "summaryEn": "The Verge AI reports a policy development in AI. Key point from the source: Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security.",
+      "overviewZh": "The Verge AI 发布了关于“Anthropic 阻止克劳德进行可能破解加密的网络安全研究”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Anthropic blocks Claude from cybersecurity research that could crack encryption”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         }
       ],
       "tags": [
-        "Models",
-        "Products",
-        "Open source"
+        "Models"
       ]
     },
     {
       "rank": 3,
-      "titleZh": "OpenAI 和 Anthropic 发现互联网密码学的“弱点”",
-      "titleEn": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "source": "The Verge AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-05",
-      "summaryZh": "The Verge AI 报道了人工智能领域的政策发展。消息来源要点：OpenAI 和 Anthropic 发布了一份联合声明，称他们已分别发现了构成互联网安全基础的密码学的弱点。",
-      "summaryEn": "The Verge AI reports a policy development in AI. Key point from the source: OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security.",
-      "overviewZh": "The Verge AI 发布了有关“OpenAI 和 Anthropic 发现互联网密码学‘弱点’”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “OpenAI and Anthropic found ‘weaknesses’ in internet cryptography”.",
+      "titleZh": "Anthropic 禁止使用 Claude 研究广泛使用的加密技术中的漏洞",
+      "titleEn": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "source": "TechCrunch AI",
+      "category": "Industry",
+      "publishedAt": "2026-12-08",
+      "summaryZh": "TechCrunch AI 报告了人工智能的行业发展。来源要点：Anthropic 引入了护栏，旨在阻止 Claude 用户研究尝试破解广泛使用的加密算法的方法。",
+      "summaryEn": "TechCrunch AI reports an industry development in AI. Key point from the source: Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "overviewZh": "TechCrunch AI 发布了有关“Anthropic 禁止使用 Claude 研究广泛使用的加密中的漏洞”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Anthropic bans use of Claude to research vulnerabilities in widely used encryption”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
         }
       ],
       "tags": [
-        "Products"
+        "Models"
       ]
     },
     {
       "rank": 4,
-      "titleZh": "NVIDIA 开放模型邀请研究人员跨领域取得突破",
-      "titleEn": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "source": "NVIDIA Blog",
+      "titleZh": "使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像。",
+      "titleEn": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "source": "Google AI Blog",
       "category": "Model",
-      "publishedAt": "2026-12-07",
-      "summaryZh": "NVIDIA 博客报道了人工智能的模型开发。来源要点：研究人员最有能力解决长期困扰其领域的问题。",
-      "summaryEn": "NVIDIA Blog reports a model development in AI. Key point from the source: Researchers are best equipped to solve the problems that have long stumped their fields.",
-      "overviewZh": "NVIDIA 博客发布了有关“NVIDIA 开放模型邀请研究人员跨领域突破”的最新更新。",
-      "overviewEn": "NVIDIA Blog published a new update about “NVIDIA Open Models Invite Researchers to Break Ground Across Fields”.",
+      "publishedAt": "2026-12-08",
+      "summaryZh": "谷歌人工智能博客报道了人工智能模型的开发。来源要点：使用 Nano Banana 3 在 Google 搜索中创建和编辑图像。",
+      "summaryEn": "Google AI Blog reports a model development in AI. Key point from the source: Create and edit images in Google Search with Nano Banana 3.",
+      "overviewZh": "Google AI 博客发布了有关“使用我们迄今为止最好的图像模型 Nano Banana 3 在搜索中创建和编辑图像”的新更新。",
+      "overviewEn": "Google AI Blog published a new update about “Create and edit images in Search with Nano Banana 3, our best image model yet.”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/"
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
         }
       ],
       "tags": [
@@ -98,24 +97,24 @@
     },
     {
       "rank": 5,
-      "titleZh": "最危险的人工智能代理行为不需要攻击者 - 帮助网络安全",
-      "titleEn": "Most risky AI agent behavior needs no attacker - Help Net Security",
-      "source": "Google News AI",
-      "category": "Policy",
+      "titleZh": "Millennium 扩大了 OpenAI 模型和专业知识的访问范围",
+      "titleEn": "Millennium expands access to OpenAI models and expertise",
+      "source": "OpenAI Blog",
+      "category": "Model",
       "publishedAt": "2026-12-08",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：最危险的 AI 代理行为不需要攻击者 Help Net Security",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Most risky AI agent behavior needs no attacker &nbsp;&nbsp; Help Net Security",
-      "overviewZh": "谷歌新闻人工智能发布了关于“最危险的人工智能代理行为不需要攻击者 - 帮助网络安全”的新更新。",
-      "overviewEn": "Google News AI published a new update about “Most risky AI agent behavior needs no attacker - Help Net Security”.",
+      "summaryZh": "OpenAI 博客报道了人工智能的模型开发。来源要点：Millennium 正在根据一项多年协议扩大对 ChatGPT 和 Codex 的访问。",
+      "summaryEn": "OpenAI Blog reports a model development in AI. Key point from the source: Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+      "overviewZh": "OpenAI 博客发布了有关“Millennium 扩大了 OpenAI 模型和专业知识的访问范围”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “Millennium expands access to OpenAI models and expertise”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zbHAwMmRkbGRTUmZZcEFETm43WmFNWHF0WnNOMGx5RHBaTGZySEUzdVVEcmtOcVgzSGZidGRSZDhzbnZ6b0ZOSGRURTkzU0VMYkEtR1FpRmtqclltMkdRaDF2QVVOTDlGX3FFSksxNEJlZmxXTHoyQVd3?oc=5"
+          "url": "https://openai.com/index/millennium-expands-openai-access"
         }
       ],
       "tags": [
-        "Agents"
+        "Models"
       ]
     }
   ]
