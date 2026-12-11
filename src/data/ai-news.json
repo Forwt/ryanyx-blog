@@ -1,72 +1,94 @@
 {
-  "updatedAt": "2026-12-10T11:16:56.988Z",
+  "updatedAt": "2026-12-11T12:01:55.599Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-48533771724",
+  "edition": "github-48778485859",
   "items": [
     {
       "rank": 1,
-      "titleZh": "谷歌正在推出 Gemini AI 工作代理",
-      "titleEn": "Google is rolling out its Gemini AI agent for work",
-      "source": "The Verge AI",
-      "category": "Product",
-      "publishedAt": "2026-12-09",
-      "summaryZh": "The Verge AI 报道了人工智能领域的产品开发。消息来源的要点：谷歌现在正在全球范围内推出 Gemini 代理，这是一种以工作为中心的人工智能代理，可以在 Google Workspace 产品和 Slack 等其他互联服务中完成任务，",
-      "summaryEn": "The Verge AI reports a product development in AI. Key point from the source: Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and",
-      "overviewZh": "The Verge AI 发布了有关“谷歌正在推出 Gemini AI 工作代理”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Google is rolling out its Gemini AI agent for work”.",
+      "titleZh": "由于首席执行官质疑行业安全方法，Anthropic 提高了人工智能风险评估并推迟了下一个高级模型 - 雅虎财经",
+      "titleEn": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-11",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：由于 CEO 质疑行业安全方法，Anthropic 提高了人工智能风险评估并推迟了下一个高级模型    雅虎财经",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches &nbsp;&nbsp; Yahoo Finance",
+      "overviewZh": "谷歌新闻 AI 发布了关于“首席执行官质疑行业安全方法，人类提高人工智能风险评估并推迟下一个高级模型 - 雅虎财经”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFpaNDA5ZzRscDhDMXYzZ1l1SXFyTVFlVnpHVFlRNHZTejREenZTMElhck5Ra3hBMkZuV1UwV3RsbmhsVW9PTkRET25aM0Y3azJ5Z1I2blgwNUFuOUcyOFNSYjVOejNrQmhrX3ZiTVo0WGFmeHJqWUVCWFd3Q0JUVlNieEVkTzl4by03aXgtbWtDVkdXaEZ3U3FTT04xOW5kdGc?oc=5"
         }
       ],
       "tags": [
-        "Agents",
         "Models"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "据《南华早报》报道，中国人工智能冠军 DeepSeek 的上海 IPO 目标估值为 2500 亿美元",
-      "titleEn": "Chinese AI champion DeepSeek said to target US$250b valuation in Shanghai IPO - South China Morning Post",
-      "source": "Google News AI",
-      "category": "Business",
+      "titleZh": "谷歌的新 Gemini 转录模型直接内置于该应用程序中",
+      "titleEn": "Google’s new Gemini transcription models are built right into the app",
+      "source": "The Verge AI",
+      "category": "Model",
       "publishedAt": "2026-12-10",
-      "summaryZh": "Google News AI 报道了人工智能领域的业务发展。消息来源要点：据称中国人工智能冠军 DeepSeek 在上海 IPO 的目标估值为 250 亿美元 南华早报",
-      "summaryEn": "Google News AI reports a business development in AI. Key point from the source: Chinese AI champion DeepSeek said to target US$250b valuation in Shanghai IPO &nbsp;&nbsp; South China Morning Post",
-      "overviewZh": "Google News AI 发布了有关“中国人工智能冠军 DeepSeek 据称将在上海 IPO 中的估值目标为 2500 亿美元 - 南华早报”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Chinese AI champion DeepSeek said to target US$250b valuation in Shanghai IPO - South China Morning Post”.",
+      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：谷歌表示，谷歌正在推出两种新的音频转录人工智能模型，它们将可以在 Gemini 应用程序中使用。",
+      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.",
+      "overviewZh": "The Verge AI 发布了有关“Google 新的 Gemini 转录模型直接内置于应用程序中”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Google’s new Gemini transcription models are built right into the app”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcE4tOXAxY0xMSnlkS2J2d1hxclp2MnJFejVoQko3WVpIbXZqUmNLeHF0R0t4Q185U1RzSklaM2ZJQTFqX1ZjNF9FbG82bEZVNWg3MXJYRllZYVpvUEZLMFpSMGR1MTZBN1ZOSGFOazVCRkppRjBwbzYwQUJoZFV2aXpSMjM5THplN1RoVzFYVEdQREJQMnZkVjVwdHN4ZlZHel85dnRDNkoxbEp2a2RadlVaVVhqeWNkSWV30gG7AUFVX3lxTE1PRVBuQTJLeDNyTG1wbjctbk00QWxmNmVCQmUzY3l4SGJ5cko0NVpjWTRqM2w1cDRPemtVSkhOX1BETEUtZFlNOWtBOUY5MThRYUJ6Qm1Tb2hBTHNKLVZVQWszS0RPMzRoR1B3YnItXy1tOXVmeEZDVVdfSVk2dmJUb1VONnZCa1Vta1V5WG5ULS12U0c3TW40TWRxamxnYzYwMW9HZ0ZsZ2hQSjVraDcwUWhMckcxa0VBeXM?oc=5"
+          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
         }
       ],
       "tags": [
-        "Business"
+        "Models",
+        "Products"
       ]
     },
     {
       "rank": 3,
-      "titleZh": "World Mechanics 斥资 3000 万美元启动，旨在深入研究为机器人提供动力的人工智能",
-      "titleEn": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "titleZh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
+      "titleEn": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "source": "TechCrunch AI",
       "category": "Product",
-      "publishedAt": "2026-12-09",
-      "summaryZh": "TechCrunch AI 报道了人工智能领域的产品开发。消息来源的关键点：neolab 表示，它将深入神经网络，以了解生成式人工智能如何理解物理世界。",
-      "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
-      "overviewZh": "TechCrunch AI 发布了有关“World Mechanics 斥资 3000 万美元启动人工智能驱动机器人内部”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “World Mechanics launches with $30 million to peer inside the AI that powers robots”.",
+      "publishedAt": "2026-12-11",
+      "summaryZh": "TechCrunch AI 报道了人工智能领域的产品开发。消息来源的关键点：Instinct 并不是唯一一个被 WhatsApp 淘汰的 AI 代理。 Twin 这样的初创公司也是如此。",
+      "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "overviewZh": "TechCrunch AI 发布了有关“AI 代理 Instinct 在 WhatsApp 被删除之前推出自己的应用程序”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “AI agent Instinct rolls out its own app ahead of WhatsApp removal”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/"
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        }
+      ],
+      "tags": [
+        "Agents"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "SynthID 检测器的新更新",
+      "titleEn": "New updates to SynthID Detector",
+      "source": "Google AI Blog",
+      "category": "Product",
+      "publishedAt": "2026-12-10",
+      "summaryZh": "谷歌人工智能博客报道了人工智能产品的开发。来源要点：Google 更新了 SynthID Detector 以检查 C2PA 内容凭证并启动了验证 AI API。",
+      "summaryEn": "Google AI Blog reports a product development in AI. Key point from the source: Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+      "overviewZh": "Google AI 博客发布了有关“SynthID 检测器的新更新”的新更新。",
+      "overviewEn": "Google AI Blog published a new update about “New updates to SynthID Detector”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
         }
       ],
       "tags": [
@@ -74,7 +96,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "titleZh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
       "titleEn": "How Mazda and OpenAI are rethinking automotive design with Astra",
       "source": "OpenAI Blog",
@@ -93,28 +115,6 @@
       ],
       "tags": [
         "Agents"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "我们正在为政策制定者共同设计人工智能研究助理。",
-      "titleEn": "We’re co-designing an AI research assistant for policymakers.",
-      "source": "Google AI Blog",
-      "category": "Policy",
-      "publishedAt": "2026-12-09",
-      "summaryZh": "谷歌人工智能博客报道了人工智能的政策发展。消息来源的要点：谷歌正在共同设计Policy Compass，这是一款人工智能助手，旨在帮助政策制定者测试南非的政策草案。",
-      "summaryEn": "Google AI Blog reports a policy development in AI. Key point from the source: Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa.",
-      "overviewZh": "谷歌人工智能博客发布了关于“我们正在为政策制定者共同设计人工智能研究助理”的最新更新。",
-      "overviewEn": "Google AI Blog published a new update about “We’re co-designing an AI research assistant for policymakers.”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
-        }
-      ],
-      "tags": [
-        "AI"
       ]
     }
   ]
