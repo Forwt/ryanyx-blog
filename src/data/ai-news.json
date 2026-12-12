@@ -1,49 +1,27 @@
 {
-  "updatedAt": "2026-12-11T12:01:55.599Z",
+  "updatedAt": "2026-12-12T12:19:17.037Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-48778485859",
+  "edition": "github-48973359047",
   "items": [
     {
       "rank": 1,
-      "titleZh": "由于首席执行官质疑行业安全方法，Anthropic 提高了人工智能风险评估并推迟了下一个高级模型 - 雅虎财经",
-      "titleEn": "Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance",
+      "titleZh": "OpenAI 推出新模型，呼吁减缓人工智能竞赛 - Tech Xplore",
+      "titleEn": "OpenAI launches new model amid growing calls to slow AI race - Tech Xplore",
       "source": "Google News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-11",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：由于 CEO 质疑行业安全方法，Anthropic 提高了人工智能风险评估并推迟了下一个高级模型    雅虎财经",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches &nbsp;&nbsp; Yahoo Finance",
-      "overviewZh": "谷歌新闻 AI 发布了关于“首席执行官质疑行业安全方法，人类提高人工智能风险评估并推迟下一个高级模型 - 雅虎财经”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Anthropic Raises AI Risk Assessments and Delays Next Advanced Model as CEO Questions Industry Safety Approaches - Yahoo Finance”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMFpaNDA5ZzRscDhDMXYzZ1l1SXFyTVFlVnpHVFlRNHZTejREenZTMElhck5Ra3hBMkZuV1UwV3RsbmhsVW9PTkRET25aM0Y3azJ5Z1I2blgwNUFuOUcyOFNSYjVOejNrQmhrX3ZiTVo0WGFmeHJqWUVCWFd3Q0JUVlNieEVkTzl4by03aXgtbWtDVkdXaEZ3U3FTT04xOW5kdGc?oc=5"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "谷歌的新 Gemini 转录模型直接内置于该应用程序中",
-      "titleEn": "Google’s new Gemini transcription models are built right into the app",
-      "source": "The Verge AI",
       "category": "Model",
-      "publishedAt": "2026-12-10",
-      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：谷歌表示，谷歌正在推出两种新的音频转录人工智能模型，它们将可以在 Gemini 应用程序中使用。",
-      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: Google is launching two new AI models for audio transcription, and they'll be available to use inside the Gemini app, the company says.",
-      "overviewZh": "The Verge AI 发布了有关“Google 新的 Gemini 转录模型直接内置于应用程序中”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Google’s new Gemini transcription models are built right into the app”.",
+      "publishedAt": "2026-12-12",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：在减缓 AI 竞赛的呼声日益高涨之际，OpenAI 推出了新模型 Tech Xplore",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: OpenAI launches new model amid growing calls to slow AI race &nbsp;&nbsp; Tech Xplore",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 在减缓 AI 竞赛的呼声日益高涨的情况下推出新模型 - Tech Xplore”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI launches new model amid growing calls to slow AI race - Tech Xplore”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5"
         }
       ],
       "tags": [
@@ -52,13 +30,79 @@
       ]
     },
     {
+      "rank": 2,
+      "titleZh": "作为人工智能基准的一击十五分钟游戏创作",
+      "titleEn": "One-shot fifteen minute game creation as an AI benchmark",
+      "source": "Hacker News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-12",
+      "summaryZh": "Hacker News AI 报道了人工智能模型的开发。来源要点：Astra 6.3 昨天发布了，作为一个 2D 像素艺术游戏的爱好者，我一次性制作了一款，一键完成，没有后续 [1]。",
+      "summaryEn": "Hacker News AI reports a model development in AI. Key point from the source: Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1].",
+      "overviewZh": "Hacker News AI 发布了关于“一次性 15 分钟游戏创建作为 AI 基准”的最新更新。",
+      "overviewEn": "Hacker News AI published a new update about “One-shot fifteen minute game creation as an AI benchmark”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.ycombinator.com/item?id=50864361"
+        }
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
       "rank": 3,
+      "titleZh": "GPT-6.3 Astra 简介",
+      "titleEn": "Introducing GPT‑6.3 Astra",
+      "source": "OpenAI Blog",
+      "category": "Model",
+      "publishedAt": "2026-12-11",
+      "summaryZh": "OpenAI 博客报道了人工智能的模型开发。来源要点：我们正在推出 GPT‑6.3 Astra，这是我们为您最努力工作而设计的新旗舰型号。",
+      "summaryEn": "OpenAI Blog reports a model development in AI. Key point from the source: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "overviewZh": "OpenAI 博客发布了有关“GPT-6.3 Astra 简介”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “Introducing GPT‑6.3 Astra”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频",
+      "titleEn": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "source": "The Verge AI",
+      "category": "Model",
+      "publishedAt": "2026-12-11",
+      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：OpenAI 正在推出 GPT-6.3 Astra，这是其新的、更高效的旗舰 AI 模型，该公司表示该模型首次可以本地感知音频和视频。",
+      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time.",
+      "overviewZh": "The Verge AI 发布了有关“OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “OpenAI says GPT-6.3 Astra now natively understands video and audio”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 5,
       "titleZh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
       "titleEn": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "source": "TechCrunch AI",
       "category": "Product",
       "publishedAt": "2026-12-11",
-      "summaryZh": "TechCrunch AI 报道了人工智能领域的产品开发。消息来源的关键点：Instinct 并不是唯一一个被 WhatsApp 淘汰的 AI 代理。 Twin 这样的初创公司也是如此。",
+      "summaryZh": "TechCrunch AI 报道了人工智能的产品开发。消息来源的关键点：Instinct 并不是唯一一个被 WhatsApp 淘汰的 AI 代理。 Twin 这样的初创公司也是如此。",
       "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
       "overviewZh": "TechCrunch AI 发布了有关“AI 代理 Instinct 在 WhatsApp 被删除之前推出自己的应用程序”的最新更新。",
       "overviewEn": "TechCrunch AI published a new update about “AI agent Instinct rolls out its own app ahead of WhatsApp removal”.",
@@ -67,50 +111,6 @@
           "labelZh": "阅读原文",
           "labelEn": "Read source",
           "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-        }
-      ],
-      "tags": [
-        "Agents"
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "SynthID 检测器的新更新",
-      "titleEn": "New updates to SynthID Detector",
-      "source": "Google AI Blog",
-      "category": "Product",
-      "publishedAt": "2026-12-10",
-      "summaryZh": "谷歌人工智能博客报道了人工智能产品的开发。来源要点：Google 更新了 SynthID Detector 以检查 C2PA 内容凭证并启动了验证 AI API。",
-      "summaryEn": "Google AI Blog reports a product development in AI. Key point from the source: Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
-      "overviewZh": "Google AI 博客发布了有关“SynthID 检测器的新更新”的新更新。",
-      "overviewEn": "Google AI Blog published a new update about “New updates to SynthID Detector”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
-        }
-      ],
-      "tags": [
-        "Products"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "马自达和 OpenAI 如何通过 Astra 重新思考汽车设计",
-      "titleEn": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "source": "OpenAI Blog",
-      "category": "Industry",
-      "publishedAt": "2026-12-09",
-      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：马自达和 OpenAI 探索用于汽车设计的人工智能代理，使用模拟来测试碰撞部件、改善空气动力学并为未来的研究提供信息。",
-      "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "overviewZh": "OpenAI 博客发布了有关“马自达和 OpenAI 如何通过 Astra 重新思考汽车设计”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “How Mazda and OpenAI are rethinking automotive design with Astra”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
         }
       ],
       "tags": [
