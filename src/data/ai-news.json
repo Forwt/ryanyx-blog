@@ -1,50 +1,71 @@
 {
-  "updatedAt": "2026-12-12T12:19:17.037Z",
+  "updatedAt": "2026-12-13T09:59:25.644Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-48973359047",
+  "edition": "github-49095654324",
   "items": [
     {
       "rank": 1,
-      "titleZh": "OpenAI 推出新模型，呼吁减缓人工智能竞赛 - Tech Xplore",
-      "titleEn": "OpenAI launches new model amid growing calls to slow AI race - Tech Xplore",
-      "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-12",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：在减缓 AI 竞赛的呼声日益高涨之际，OpenAI 推出了新模型 Tech Xplore",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: OpenAI launches new model amid growing calls to slow AI race &nbsp;&nbsp; Tech Xplore",
-      "overviewZh": "Google News AI 发布了有关“OpenAI 在减缓 AI 竞赛的呼声日益高涨的情况下推出新模型 - Tech Xplore”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI launches new model amid growing calls to slow AI race - Tech Xplore”.",
+      "titleZh": "AI 代理利用从显示器中提取的私钥破解 HDMI 视频加密",
+      "titleEn": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
+      "source": "Hacker News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-13",
+      "summaryZh": "Hacker News AI 报道了人工智能的政策发展。来源要点：文章网址：https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-",
+      "summaryEn": "Hacker News AI reports a policy development in AI. Key point from the source: Article URL: https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-",
+      "overviewZh": "Hacker News AI 发布了有关“AI 代理利用从监视器中提取的私钥破解 HDMI 视频加密”的最新更新。",
+      "overviewEn": "Hacker News AI published a new update about “AI agent cracks HDMI video encryption with private keys pulled from monitor”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NX1NBN0I4eVFJTEpXUkNmUTVLRzVGNTdKX21sMzh1dGMwV3QwaTRIWHRGUHR0b2UxTGpWZGFsVWc2a25RWGZXQ2lBM3pfZVZvVUpUNDJRM2hWUmxkNm9j?oc=5"
+          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
         }
       ],
       "tags": [
-        "Models",
-        "Products"
+        "Agents"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "作为人工智能基准的一击十五分钟游戏创作",
-      "titleEn": "One-shot fifteen minute game creation as an AI benchmark",
-      "source": "Hacker News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-12",
-      "summaryZh": "Hacker News AI 报道了人工智能模型的开发。来源要点：Astra 6.3 昨天发布了，作为一个 2D 像素艺术游戏的爱好者，我一次性制作了一款，一键完成，没有后续 [1]。",
-      "summaryEn": "Hacker News AI reports a model development in AI. Key point from the source: Astra 6.3 came out yesterday, and being a lover of 2d pixel art games, I made one in a single prompt, one-shot, no follow-ups [1].",
-      "overviewZh": "Hacker News AI 发布了关于“一次性 15 分钟游戏创建作为 AI 基准”的最新更新。",
-      "overviewEn": "Hacker News AI published a new update about “One-shot fifteen minute game creation as an AI benchmark”.",
+      "titleZh": "Agentic AI 安全：Teleport 首席执行官谈 Agent Swarm 风险 - Cyber​​ Magazine",
+      "titleEn": "Agentic AI Security: Teleport CEO on Agent Swarm Risks - Cyber Magazine",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-13",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：Agentic AI Security：Teleport CEO 谈 Agent Swarm Risks 网络杂志",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Agentic AI Security: Teleport CEO on Agent Swarm Risks &nbsp;&nbsp; Cyber Magazine",
+      "overviewZh": "Google News AI 发布了有关“Agent AI 安全：Teleport CEO 谈 Agent Swarm 风险 - 网络杂志”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Agentic AI Security: Teleport CEO on Agent Swarm Risks - Cyber Magazine”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.ycombinator.com/item?id=50864361"
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmVVdnlMSVJkTW0yWkJIRjE2MUh1VGhlUlh2d2ttQmc1aUxORko2Vm95N3BaaVVEaWg2OVpFUS1PajJUeTBRaDdYWGlDYkFkSjVUMjVUUGFaVHJ3TUdDbzRWUFdJUUtoOXhBSmNNa3hQOGRmWnI3aVVUU2puZ0owdWRVZlR4Z19feUUwMQ?oc=5"
+        }
+      ],
+      "tags": [
+        "Agents"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "前 OpenAI 和 Anthropic 安全内部人士请求立法者约束前雇主",
+      "titleEn": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-12",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源的要点：前 OpenAI 和 Anthropic 安全员工正在推动立法以减缓前沿人工智能的发展，理由是担心实验室内部的竞争压力削弱了确保人工智能安全的努力。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "overviewZh": "TechCrunch AI 发布了关于“前 OpenAI 和 Anthropic 安全内部人士向立法者寻求控制前雇主”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
         }
       ],
       "tags": [
@@ -52,13 +73,13 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "titleZh": "GPT-6.3 Astra 简介",
       "titleEn": "Introducing GPT‑6.3 Astra",
       "source": "OpenAI Blog",
       "category": "Model",
       "publishedAt": "2026-12-11",
-      "summaryZh": "OpenAI 博客报道了人工智能的模型开发。来源要点：我们正在推出 GPT‑6.3 Astra，这是我们为您最努力工作而设计的新旗舰型号。",
+      "summaryZh": "OpenAI 博客报道了人工智能的模型开发。来源要点：我们正在推出 GPT‑6.3 Astra，这是我们为您最努力的工作而设计的新旗舰型号。",
       "summaryEn": "OpenAI Blog reports a model development in AI. Key point from the source: We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
       "overviewZh": "OpenAI 博客发布了有关“GPT-6.3 Astra 简介”的最新更新。",
       "overviewEn": "OpenAI Blog published a new update about “Introducing GPT‑6.3 Astra”.",
@@ -74,7 +95,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "titleZh": "OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频",
       "titleEn": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "source": "The Verge AI",
@@ -93,28 +114,6 @@
       ],
       "tags": [
         "Models"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "AI 代理 Instinct 在 WhatsApp 下架之前推出了自己的应用程序",
-      "titleEn": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "source": "TechCrunch AI",
-      "category": "Product",
-      "publishedAt": "2026-12-11",
-      "summaryZh": "TechCrunch AI 报道了人工智能的产品开发。消息来源的关键点：Instinct 并不是唯一一个被 WhatsApp 淘汰的 AI 代理。 Twin 这样的初创公司也是如此。",
-      "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "overviewZh": "TechCrunch AI 发布了有关“AI 代理 Instinct 在 WhatsApp 被删除之前推出自己的应用程序”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “AI agent Instinct rolls out its own app ahead of WhatsApp removal”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
-        }
-      ],
-      "tags": [
-        "Agents"
       ]
     }
   ]
