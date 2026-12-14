@@ -1,79 +1,58 @@
 {
-  "updatedAt": "2026-12-13T09:59:25.644Z",
+  "updatedAt": "2026-12-14T10:45:18.750Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-49095654324",
+  "edition": "github-49268224055",
   "items": [
     {
       "rank": 1,
-      "titleZh": "AI 代理利用从显示器中提取的私钥破解 HDMI 视频加密",
-      "titleEn": "AI agent cracks HDMI video encryption with private keys pulled from monitor",
-      "source": "Hacker News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-13",
-      "summaryZh": "Hacker News AI 报道了人工智能的政策发展。来源要点：文章网址：https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-",
-      "summaryEn": "Hacker News AI reports a policy development in AI. Key point from the source: Article URL: https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-",
-      "overviewZh": "Hacker News AI 发布了有关“AI 代理利用从监视器中提取的私钥破解 HDMI 视频加密”的最新更新。",
-      "overviewEn": "Hacker News AI published a new update about “AI agent cracks HDMI video encryption with private keys pulled from monitor”.",
+      "titleZh": "Anthropic 首席执行官表示，其模型的发布风险都不会太大 - Bloomberg.com",
+      "titleEn": "Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-14",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。消息来源的关键点：Anthropic 首席执行官表示，其模型的发布风险都不大    Bloomberg.com",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Anthropic CEO Says None of Its Models Are Too Risky to Release &nbsp;&nbsp; Bloomberg.com",
+      "overviewZh": "谷歌新闻 AI 发布了有关“Anthropic 首席执行官称其模型发布风险太大 - Bloomberg.com”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Anthropic CEO Says None of Its Models Are Too Risky to Release - Bloomberg.com”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/ai-agent-cracks-hdmi-video-encryption-with-private-keys-pulled-from-monitor-firmwares-intercepts-and-records-4k-netflix-video-keys-decrypt-hdcp-2-x-protected-hdmi-video-revoking-them-could-cut-off-owners-of-up-to-303-models"
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVVpWd1RKZjRrNl9RMjVVbm1vMlJhSFJiTnZ4dGthVE5IM1JKWEE2QXQ5TWR2dHVHZ2NTcGVENklCTjJGWmNTVWZ1TGFfeWVPX0JCbzVJVXI5VGlaVUJfNW96MnNQZUtQUlQ3bUk3Wmh0M1BQbkh0YkJyS0M1b2dDbEhiSUNRN19xX1ByelJBWkxvM0psZ0I2bVlzS2t4SUZpZnR2S0dfUENLdHRkLUZsSWRsTQ?oc=5"
         }
       ],
       "tags": [
-        "Agents"
+        "Models",
+        "Products"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Agentic AI 安全：Teleport 首席执行官谈 Agent Swarm 风险 - Cyber​​ Magazine",
-      "titleEn": "Agentic AI Security: Teleport CEO on Agent Swarm Risks - Cyber Magazine",
-      "source": "Google News AI",
+      "titleZh": "Claude用户最大的诉求是AI安全",
+      "titleEn": "Claude users’ biggest request is AI safety",
+      "source": "TechCrunch AI",
       "category": "Policy",
       "publishedAt": "2026-12-13",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：Agentic AI Security：Teleport CEO 谈 Agent Swarm Risks 网络杂志",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Agentic AI Security: Teleport CEO on Agent Swarm Risks &nbsp;&nbsp; Cyber Magazine",
-      "overviewZh": "Google News AI 发布了有关“Agent AI 安全：Teleport CEO 谈 Agent Swarm 风险 - 网络杂志”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Agentic AI Security: Teleport CEO on Agent Swarm Risks - Cyber Magazine”.",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Anthropic 向 490,074 名 Claude 和 Claude Code 用户询问了人工智能如何影响他们的生活以及他们想从公司得到什么。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "overviewZh": "TechCrunch AI 发布了有关“Claude 用户最大的要求是 AI 安全”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Claude users’ biggest request is AI safety”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmVVdnlMSVJkTW0yWkJIRjE2MUh1VGhlUlh2d2ttQmc1aUxORko2Vm95N3BaaVVEaWg2OVpFUS1PajJUeTBRaDdYWGlDYkFkSjVUMjVUUGFaVHJ3TUdDbzRWUFdJUUtoOXhBSmNNa3hQOGRmWnI3aVVUU2puZ0owdWRVZlR4Z19feUUwMQ?oc=5"
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
         }
       ],
       "tags": [
-        "Agents"
+        "Models"
       ]
     },
     {
       "rank": 3,
-      "titleZh": "前 OpenAI 和 Anthropic 安全内部人士请求立法者约束前雇主",
-      "titleEn": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-12",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源的要点：前 OpenAI 和 Anthropic 安全员工正在推动立法以减缓前沿人工智能的发展，理由是担心实验室内部的竞争压力削弱了确保人工智能安全的努力。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "overviewZh": "TechCrunch AI 发布了关于“前 OpenAI 和 Anthropic 安全内部人士向立法者寻求控制前雇主”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-        }
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "rank": 4,
       "titleZh": "GPT-6.3 Astra 简介",
       "titleEn": "Introducing GPT‑6.3 Astra",
       "source": "OpenAI Blog",
@@ -95,7 +74,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 4,
       "titleZh": "OpenAI 表示 GPT-6.3 Astra 现在可以原生理解视频和音频",
       "titleEn": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
       "source": "The Verge AI",
@@ -110,6 +89,28 @@
           "labelZh": "阅读原文",
           "labelEn": "Read source",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "人类老板说“我们不知道”人工智能模型如何工作 - BBC",
+      "titleEn": "Anthropic boss says 'we don't know how' AI models work - BBC",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-14",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。消息来源的关键点：人类老板说“我们不知道”人工智能模型是如何工作的 BBC",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Anthropic boss says 'we don't know how' AI models work &nbsp;&nbsp; BBC",
+      "overviewZh": "Google News AI 发布了有关“人类老板说‘我们不知道’人工智能模型如何工作 - BBC”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Anthropic boss says 'we don't know how' AI models work - BBC”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqajdDZXVCejVtamQ0QW5hSWg1NUxPclZoSUF2VmRzTTRYU2ttWTRoMDdGTEE5c3FJNzA4OUFjTWVZX1JzZjB2bUZjVTBWaXFCT29TeUVEdk1tVlU?oc=5"
         }
       ],
       "tags": [
