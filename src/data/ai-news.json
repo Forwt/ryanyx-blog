@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-16T10:12:03.714Z",
+  "updatedAt": "2026-12-17T03:15:20.675Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-49772143494",
+  "edition": "github-49966035643",
   "items": [
     {
       "rank": 1,
@@ -32,20 +32,64 @@
     },
     {
       "rank": 2,
-      "titleZh": "在前沿人工智能公司中嵌入独立评估者的政策原则 - Anthropic",
-      "titleEn": "Policy principles for embedding independent evaluators in frontier AI companies - Anthropic",
-      "source": "Google News AI",
-      "category": "Policy",
+      "titleZh": "利用 Gemini Titanium 推进前沿网络防御",
+      "titleEn": "Advancing frontier cyber defense with Gemini Titanium",
+      "source": "Google AI Blog",
+      "category": "Model",
       "publishedAt": "2026-12-16",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：在前沿人工智能公司中嵌入独立评估者的政策原则 Anthropic",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Policy principles for embedding independent evaluators in frontier AI companies &nbsp;&nbsp; Anthropic",
-      "overviewZh": "Google News AI 发布了关于“在前沿人工智能公司中嵌入独立评估者的政策原则 - Anthropic”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Policy principles for embedding independent evaluators in frontier AI companies - Anthropic”.",
+      "summaryZh": "谷歌人工智能博客报道了人工智能模型的开发。来源要点：Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
+      "summaryEn": "Google AI Blog reports a model development in AI. Key point from the source: Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
+      "overviewZh": "谷歌人工智能博客发布了有关“利用 Gemini Titanium 推进前沿网络防御”的最新更新。",
+      "overviewEn": "Google AI Blog published a new update about “Advancing frontier cyber defense with Gemini Titanium”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "华盛顿邮报：各国起诉 OpenAI 和其他人工智能公司，指控他们推出了危险技术",
+      "titleEn": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
+      "source": "Google News AI",
+      "category": "Product",
+      "publishedAt": "2026-12-17",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：各国起诉 OpenAI 和其他人工智能公司，指控他们推出了危险技术 华盛顿邮报",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: States sue OpenAI, other AI firms alleging they launched dangerous technology &nbsp;&nbsp; The Washington Post",
+      "overviewZh": "谷歌新闻 AI 发布了关于“各国起诉 OpenAI 和其他人工智能公司，指控他们推出危险技术 - 华盛顿邮报”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
+        }
+      ],
+      "tags": [
+        "Products"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "各国起诉人工智能巨头，要求其停止“超危险”人工智能开发",
+      "titleEn": "States sue AI giants to halt ‘ultrahazardous’ AI development",
+      "source": "The Verge AI",
+      "category": "Industry",
+      "publishedAt": "2026-12-16",
+      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源要点：四个州正在起诉一些全球最大的人工智能公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，试图阻止日益强大的人工智能公司的发展。",
+      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerfu",
+      "overviewZh": "The Verge AI 发布了有关“各国起诉人工智能巨头以停止‘超危险’人工智能开发”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “States sue AI giants to halt ‘ultrahazardous’ AI development”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
         }
       ],
       "tags": [
@@ -53,65 +97,21 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "Muse AI 现在有 Windows 应用程序",
-      "titleEn": "Muse AI now has a Windows app",
-      "source": "The Verge AI",
-      "category": "Product",
-      "publishedAt": "2026-12-15",
-      "summaryZh": "The Verge AI 报道了人工智能领域的产品开发。消息来源的要点：Meta 现在正在推出适用于 Muse（其热门的 AI 代理）的 Windows 应用程序，您可以从 Microsoft Store 下载该应用程序。",
-      "summaryEn": "The Verge AI reports a product development in AI. Key point from the source: Meta is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Store.",
-      "overviewZh": "The Verge AI 发布了有关“Muse AI 现在拥有 Windows 应用程序”的新更新。",
-      "overviewEn": "The Verge AI published a new update about “Muse AI now has a Windows app”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
-        }
-      ],
-      "tags": [
-        "Agents"
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "人工智能的使用正在加速。公司之间的差距也是如此。",
-      "titleEn": "AI use is accelerating. So is the gap between companies.",
-      "source": "OpenAI Blog",
-      "category": "Business",
-      "publishedAt": "2026-12-15",
-      "summaryZh": "OpenAI 博客报道了人工智能领域的业务发展。来源要点：2026 年企业人工智能使用量将增加一倍以上，并且代理遍布各行业。",
-      "summaryEn": "OpenAI Blog reports a business development in AI. Key point from the source: Enterprise AI use more than doubled in 2026, and agents spread across industries.",
-      "overviewZh": "OpenAI 博客发布了有关“人工智能使用正在加速。公司之间的差距也在加速。”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “AI use is accelerating. So is the gap between companies.”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://openai.com/index/enterprise-ai-in-2027"
-        }
-      ],
-      "tags": [
-        "Agents"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "Gemini 4 如何帮助科学家加速他们的研究",
-      "titleEn": "How Gemini 4 is helping scientists accelerate their research",
-      "source": "Google AI Blog",
-      "category": "Industry",
-      "publishedAt": "2026-12-15",
-      "summaryZh": "谷歌人工智能博客报道了人工智能的行业发展。来源要点：了解 Gemini 4 和 Google Antigravity 如何加速量子物理学、蛋白质生物学和科学模拟的发现。",
-      "summaryEn": "Google AI Blog reports an industry development in AI. Key point from the source: See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
-      "overviewZh": "Google AI 博客发布了有关“Gemini 4 如何帮助科学家加速研究”的最新更新。",
-      "overviewEn": "Google AI Blog published a new update about “How Gemini 4 is helping scientists accelerate their research”.",
+      "titleZh": "德国电信如何将对话变成联系",
+      "titleEn": "How Deutsche Telekom turns conversation into connection",
+      "source": "OpenAI Blog",
+      "category": "Model",
+      "publishedAt": "2026-12-16",
+      "summaryZh": "OpenAI 博客报道了人工智能的模型开发。来源要点：了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译为电话呼叫，打破语言障碍并加速创新。",
+      "summaryEn": "OpenAI Blog reports a model development in AI. Key point from the source: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "overviewZh": "OpenAI 博客发布了有关“德国电信如何将对话转变为联系”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “How Deutsche Telekom turns conversation into connection”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
         }
       ],
       "tags": [
