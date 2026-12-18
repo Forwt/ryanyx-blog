@@ -1,95 +1,52 @@
 {
-  "updatedAt": "2026-12-17T03:15:20.675Z",
+  "updatedAt": "2026-12-18T02:20:09.965Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-49966035643",
+  "edition": "github-50208465240",
   "items": [
     {
       "rank": 1,
-      "titleZh": "OpenAI 的安全审计师之一 Goodfire 以 2.1B 美元的估值筹集了 2 亿美元",
-      "titleEn": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+      "titleZh": "Mistral 推出两款新模型瞄准中国开放人工智能主导地位",
+      "titleEn": "Mistral takes aim at China’s open AI dominance with two new models",
       "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-15",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源的关键点：Goodfire 于 2024 年推出，是 OpenAI 刚刚聘请的少数几个帮助其更好地理解（和控制）其创建的强大模型的公司之一。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
-      "overviewZh": "TechCrunch AI 发布了有关“OpenAI 安全审计师之一 Goodfire 以 2.1 亿美元估值筹集 2 亿美元”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation”.",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-17",
+      "summaryZh": "TechCrunch AI 报告了人工智能基础设施的发展情况。消息来源要点：法国人工智能初创公司 Mistral 发布了两款规模较小、功能强大的开放权重模型，在性能和效率方面可与中国竞争对手相媲美，以引领人工智能前沿。",
+      "summaryEn": "TechCrunch AI reports an infrastructure development in AI. Key point from the source: French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "overviewZh": "TechCrunch AI 发布了有关“Mistral 通过两种新模型瞄准中国开放人工智能主导地位”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Mistral takes aim at China’s open AI dominance with two new models”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
         }
       ],
       "tags": [
         "Models",
         "Products",
+        "Open source",
         "Business"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "利用 Gemini Titanium 推进前沿网络防御",
-      "titleEn": "Advancing frontier cyber defense with Gemini Titanium",
+      "titleZh": "生物医学 EmbeddingGemma 简介",
+      "titleEn": "Introducing EmbeddingGemma for Biomedicine",
       "source": "Google AI Blog",
       "category": "Model",
-      "publishedAt": "2026-12-16",
-      "summaryZh": "谷歌人工智能博客报道了人工智能模型的开发。来源要点：Gemini Titanium 是我们的前沿网络安全模型，具有最先进的网络防御性能。",
-      "summaryEn": "Google AI Blog reports a model development in AI. Key point from the source: Gemini Titanium is our frontier cybersecurity model with state-of-the-art performance for cyber defense.",
-      "overviewZh": "谷歌人工智能博客发布了有关“利用 Gemini Titanium 推进前沿网络防御”的最新更新。",
-      "overviewEn": "Google AI Blog published a new update about “Advancing frontier cyber defense with Gemini Titanium”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "华盛顿邮报：各国起诉 OpenAI 和其他人工智能公司，指控他们推出了危险技术",
-      "titleEn": "States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post",
-      "source": "Google News AI",
-      "category": "Product",
       "publishedAt": "2026-12-17",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：各国起诉 OpenAI 和其他人工智能公司，指控他们推出了危险技术 华盛顿邮报",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: States sue OpenAI, other AI firms alleging they launched dangerous technology &nbsp;&nbsp; The Washington Post",
-      "overviewZh": "谷歌新闻 AI 发布了关于“各国起诉 OpenAI 和其他人工智能公司，指控他们推出危险技术 - 华盛顿邮报”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “States sue OpenAI, other AI firms alleging they launched dangerous technology - The Washington Post”.",
+      "summaryZh": "谷歌人工智能博客报道了人工智能模型的开发。来源要点：使用 EmbeddingGemma 为生物医学构建跨文本、图像和单细胞数据的私有、多模式搜索和分类。",
+      "summaryEn": "Google AI Blog reports a model development in AI. Key point from the source: Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "overviewZh": "Google AI 博客发布了有关“生物医学 EmbeddingGemma 简介”的最新更新。",
+      "overviewEn": "Google AI Blog published a new update about “Introducing EmbeddingGemma for Biomedicine”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUXpfdTRqMEJaR1pSYXg1SG5QYkZ3Zy1xblBMRlRQa1JYTXIybktGRmhTa09KNFpaSW5VYWNfOVBMOFA2bHFLTWpjNkJGUzJXOGVwZVRsSWpWMEt0c2FhNXMtNHk5dTdXbE5vNDREVm5XV1hHVFlLU0RvT1BnOTVkVThPTTJvOWE2MmwxdFlRRHJTNEpWdDB5M2E1V016eWM0VHY4TGJWeW1YNGUxbXZCakwxNkc?oc=5"
-        }
-      ],
-      "tags": [
-        "Products"
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "各国起诉人工智能巨头，要求其停止“超危险”人工智能开发",
-      "titleEn": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "source": "The Verge AI",
-      "category": "Industry",
-      "publishedAt": "2026-12-16",
-      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源要点：四个州正在起诉一些全球最大的人工智能公司，包括 OpenAI、Anthropic、Google、Meta 和 SpaceX，试图阻止日益强大的人工智能公司的发展。",
-      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerfu",
-      "overviewZh": "The Verge AI 发布了有关“各国起诉人工智能巨头以停止‘超危险’人工智能开发”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “States sue AI giants to halt ‘ultrahazardous’ AI development”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
         }
       ],
       "tags": [
@@ -97,25 +54,70 @@
       ]
     },
     {
-      "rank": 5,
-      "titleZh": "德国电信如何将对话变成联系",
-      "titleEn": "How Deutsche Telekom turns conversation into connection",
-      "source": "OpenAI Blog",
+      "rank": 3,
+      "titleZh": "人们正在病毒般地将 GPT-6.3 Astra 变成监控机器",
+      "titleEn": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "source": "The Verge AI",
       "category": "Model",
-      "publishedAt": "2026-12-16",
-      "summaryZh": "OpenAI 博客报道了人工智能的模型开发。来源要点：了解德国电信如何使用 OpenAI 模型和 Codex 将实时 AI 翻译为电话呼叫，打破语言障碍并加速创新。",
-      "summaryEn": "OpenAI Blog reports a model development in AI. Key point from the source: Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "overviewZh": "OpenAI 博客发布了有关“德国电信如何将对话转变为联系”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “How Deutsche Telekom turns conversation into connection”.",
+      "publishedAt": "2026-12-17",
+      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：从猜测 PIN 码和读唇语，到重建破碎的文档和通过笔的移动破译笔迹，OpenAI 的最新旗舰模型似乎具有 u",
+      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u",
+      "overviewZh": "The Verge AI 发布了关于“人们正在将 GPT-6.3 Astra 变成监控机器”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “People are going viral turning GPT-6.3 Astra into a surveillance machine”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
         }
       ],
       "tags": [
         "Models"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "OpenAI 在年底收入增长之际发布新的 GPT-6.3 Astra AI 模型 - 华尔街日报",
+      "titleEn": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+      "source": "Google News AI",
+      "category": "Business",
+      "publishedAt": "2026-12-17",
+      "summaryZh": "Google News AI 报道了人工智能领域的业务发展。来源要点：OpenAI 在年终收入增长之际发布新的 GPT-6.3 Astra AI 模型 华尔街日报",
+      "summaryEn": "Google News AI reports a business development in AI. Key point from the source: OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push &nbsp;&nbsp; WSJ",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 在年终收入推动中发布新的 GPT-6.3 Astra AI 模型 - 华尔街日报”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "PerfectTed 正在让人工智能成为每个人的优势",
+      "titleEn": "PerfectTed is making AI everyone’s advantage",
+      "source": "OpenAI Blog",
+      "category": "Product",
+      "publishedAt": "2026-12-17",
+      "summaryZh": "OpenAI 博客报道了人工智能领域的产品开发。来源要点：了解 PerfectTed 如何使用 ChatGPT、Codex 和 OpenAI API 来释放创造力、自动化工作流程并帮助其团队扩大全球抹茶品牌的规模。",
+      "summaryEn": "OpenAI Blog reports a product development in AI. Key point from the source: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "overviewZh": "OpenAI 博客发布了有关“PerfectTed 正在使人工智能成为每个人的优势”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “PerfectTed is making AI everyone’s advantage”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://openai.com/business/customer-stories/perfectted"
+        }
+      ],
+      "tags": [
+        "AI"
       ]
     }
   ]
