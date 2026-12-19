@@ -1,22 +1,45 @@
 {
-  "updatedAt": "2026-12-18T02:20:09.965Z",
+  "updatedAt": "2026-12-19T02:11:29.404Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-50208465240",
+  "edition": "github-50429992258",
   "items": [
     {
       "rank": 1,
+      "titleZh": "基金会星期五：谷歌、OpenAI 和 Meta 发布新的人工智能模型 - SiliconANGLE",
+      "titleEn": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-19",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：基金会星期五：Google、OpenAI 和 Meta 发布新的 AI 模型 SiliconANGLE",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Foundation Friday: Google, OpenAI and Meta release new AI models &nbsp;&nbsp; SiliconANGLE",
+      "overviewZh": "Google News AI 发布了有关“基金会星期五：Google、OpenAI 和 Meta 发布新的 AI 模型 - SiliconANGLE”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 2,
       "titleZh": "Mistral 推出两款新模型瞄准中国开放人工智能主导地位",
-      "titleEn": "Mistral takes aim at China’s open AI dominance with two new models",
+      "titleEn": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "source": "TechCrunch AI",
       "category": "Infrastructure",
       "publishedAt": "2026-12-17",
       "summaryZh": "TechCrunch AI 报告了人工智能基础设施的发展情况。消息来源要点：法国人工智能初创公司 Mistral 发布了两款规模较小、功能强大的开放权重模型，在性能和效率方面可与中国竞争对手相媲美，以引领人工智能前沿。",
       "summaryEn": "TechCrunch AI reports an infrastructure development in AI. Key point from the source: French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "overviewZh": "TechCrunch AI 发布了有关“Mistral 通过两种新模型瞄准中国开放人工智能主导地位”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Mistral takes aim at China’s open AI dominance with two new models”.",
+      "overviewZh": "TechCrunch AI 发布了有关“Mistral 以 2 个新模型瞄准中国开放人工智能主导地位”的最新动态。",
+      "overviewEn": "TechCrunch AI published a new update about “Mistral takes aim at China’s open AI dominance with 2 new models”.",
       "links": [
         {
           "labelZh": "阅读原文",
@@ -32,7 +55,29 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
+      "titleZh": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
+      "titleEn": "ChatGPT’s Skydive voice control is now on Windows",
+      "source": "The Verge AI",
+      "category": "Product",
+      "publishedAt": "2026-12-18",
+      "summaryZh": "The Verge AI 报道了人工智能领域的产品开发。消息来源的要点：OpenAI 今天宣布，本周早些时候，OpenAI 刚刚在 macOS 上推出了适用于 macOS 计算机的 Skydive 语音控制模式，但现在可以在 Windows 上的 ChatGPT 桌面应用程序上使用该模式。",
+      "summaryEn": "The Verge AI reports a product development in AI. Key point from the source: OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+      "overviewZh": "The Verge AI 发布了有关“ChatGPT 的 Skydive 语音控制现已在 Windows 上运行”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “ChatGPT’s Skydive voice control is now on Windows”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        }
+      ],
+      "tags": [
+        "Products"
+      ]
+    },
+    {
+      "rank": 4,
       "titleZh": "生物医学 EmbeddingGemma 简介",
       "titleEn": "Introducing EmbeddingGemma for Biomedicine",
       "source": "Google AI Blog",
@@ -54,70 +99,25 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "人们正在病毒般地将 GPT-6.3 Astra 变成监控机器",
-      "titleEn": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "source": "The Verge AI",
-      "category": "Model",
-      "publishedAt": "2026-12-17",
-      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：从猜测 PIN 码和读唇语，到重建破碎的文档和通过笔的移动破译笔迹，OpenAI 的最新旗舰模型似乎具有 u",
-      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an u",
-      "overviewZh": "The Verge AI 发布了关于“人们正在将 GPT-6.3 Astra 变成监控机器”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “People are going viral turning GPT-6.3 Astra into a surveillance machine”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "OpenAI 在年底收入增长之际发布新的 GPT-6.3 Astra AI 模型 - 华尔街日报",
-      "titleEn": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
-      "source": "Google News AI",
-      "category": "Business",
-      "publishedAt": "2026-12-17",
-      "summaryZh": "Google News AI 报道了人工智能领域的业务发展。来源要点：OpenAI 在年终收入增长之际发布新的 GPT-6.3 Astra AI 模型 华尔街日报",
-      "summaryEn": "Google News AI reports a business development in AI. Key point from the source: OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push &nbsp;&nbsp; WSJ",
-      "overviewZh": "Google News AI 发布了有关“OpenAI 在年终收入推动中发布新的 GPT-6.3 Astra AI 模型 - 华尔街日报”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5"
-        }
-      ],
-      "tags": [
-        "Models",
-        "Products"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "PerfectTed 正在让人工智能成为每个人的优势",
-      "titleEn": "PerfectTed is making AI everyone’s advantage",
+      "titleZh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
+      "titleEn": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "source": "OpenAI Blog",
       "category": "Product",
-      "publishedAt": "2026-12-17",
-      "summaryZh": "OpenAI 博客报道了人工智能领域的产品开发。来源要点：了解 PerfectTed 如何使用 ChatGPT、Codex 和 OpenAI API 来释放创造力、自动化工作流程并帮助其团队扩大全球抹茶品牌的规模。",
-      "summaryEn": "OpenAI Blog reports a product development in AI. Key point from the source: Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "overviewZh": "OpenAI 博客发布了有关“PerfectTed 正在使人工智能成为每个人的优势”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “PerfectTed is making AI everyone’s advantage”.",
+      "publishedAt": "2026-12-18",
+      "summaryZh": "OpenAI 博客报道了人工智能领域的产品开发。来源要点：OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。",
+      "summaryEn": "OpenAI Blog reports a product development in AI. Key point from the source: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "overviewZh": "OpenAI 博客发布了关于“留在循环中：衡量人类对代理介导的人工智能研究的监督”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “Staying in the loop: Measuring human oversight of agent-mediated AI research”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://openai.com/business/customer-stories/perfectted"
+          "url": "https://openai.com/index/human-oversight-of-ai-research"
         }
       ],
       "tags": [
-        "AI"
+        "Agents"
       ]
     }
   ]
