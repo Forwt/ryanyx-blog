@@ -1,57 +1,53 @@
 {
-  "updatedAt": "2026-12-19T02:11:29.404Z",
+  "updatedAt": "2026-12-20T01:55:46.631Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-50429992258",
+  "edition": "github-50567502324",
   "items": [
     {
       "rank": 1,
-      "titleZh": "基金会星期五：谷歌、OpenAI 和 Meta 发布新的人工智能模型 - SiliconANGLE",
-      "titleEn": "Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE",
-      "source": "Google News AI",
-      "category": "Model",
+      "titleZh": "Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？",
+      "titleEn": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "source": "TechCrunch AI",
+      "category": "Policy",
       "publishedAt": "2026-12-19",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：基金会星期五：Google、OpenAI 和 Meta 发布新的 AI 模型 SiliconANGLE",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Foundation Friday: Google, OpenAI and Meta release new AI models &nbsp;&nbsp; SiliconANGLE",
-      "overviewZh": "Google News AI 发布了有关“基金会星期五：Google、OpenAI 和 Meta 发布新的 AI 模型 - SiliconANGLE”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Foundation Friday: Google, OpenAI and Meta release new AI models - SiliconANGLE”.",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Anthropic 表示，“我们预计这种方法不会受欢迎。”",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Anthropic said, \"We expect this approach to be unpopular.\"",
+      "overviewZh": "TechCrunch AI 发布了关于“Anthropic 是为了安全而限制人工智能研究，还是为了‘压制’其竞争对手？”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWEtbjFmWHVmNDJvNXk4N0xNd2JZbFJjaUdOa0hkSGEwYWgwTHdLQnE1U3cyaUhHeDJpWlRVX0htMHdlM01iRTZzLThrWHVGX25EVTZnTm85WnB6VFhVSGtLTEtna1owQ2hWTm1lZTRsemhNVVFvc25pWmNoZHlUby1jVDk3aVFtNGlnSTJrcWNrd3l1aUFiR3J4cnlzUTNE?oc=5"
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
         }
       ],
       "tags": [
-        "Models",
-        "Products"
+        "AI"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Mistral 推出两款新模型瞄准中国开放人工智能主导地位",
-      "titleEn": "Mistral takes aim at China’s open AI dominance with 2 new models",
-      "source": "TechCrunch AI",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-17",
-      "summaryZh": "TechCrunch AI 报告了人工智能基础设施的发展情况。消息来源要点：法国人工智能初创公司 Mistral 发布了两款规模较小、功能强大的开放权重模型，在性能和效率方面可与中国竞争对手相媲美，以引领人工智能前沿。",
-      "summaryEn": "TechCrunch AI reports an infrastructure development in AI. Key point from the source: French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "overviewZh": "TechCrunch AI 发布了有关“Mistral 以 2 个新模型瞄准中国开放人工智能主导地位”的最新动态。",
-      "overviewEn": "TechCrunch AI published a new update about “Mistral takes aim at China’s open AI dominance with 2 new models”.",
+      "titleZh": "“AI 切尔诺贝利”：安全人才外流冲击 OpenAI、Anthropic 和 Google - Axios",
+      "titleEn": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-19",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：“AI 切尔诺贝利”：安全人才流失内部打击 OpenAI、Anthropic 和 Google Axios",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google &nbsp;&nbsp; Axios",
+      "overviewZh": "Google News AI 发布了有关“AI 切尔诺贝利”的最新更新：OpenAI、Anthropic 和 Google 面临的安全人才流失内部 - Axios”。",
+      "overviewEn": "Google News AI published a new update about “\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5"
         }
       ],
       "tags": [
-        "Models",
-        "Products",
-        "Open source",
-        "Business"
+        "AI"
       ]
     },
     {
