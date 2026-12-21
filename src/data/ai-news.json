@@ -1,13 +1,36 @@
 {
-  "updatedAt": "2026-12-20T01:55:46.631Z",
+  "updatedAt": "2026-12-21T02:05:49.073Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-50567502324",
+  "edition": "github-50711810023",
   "items": [
     {
       "rank": 1,
+      "titleZh": "谷歌研究推出用于 Agentic LLM 微调的 Model Specializer",
+      "titleEn": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-20",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：Google Research 推出用于 Agentic LLM 微调的 Model Specializer MarkTechPost",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning &nbsp;&nbsp; MarkTechPost",
+      "overviewZh": "Google News AI 发布了有关“Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5"
+        }
+      ],
+      "tags": [
+        "Agents",
+        "Models"
+      ]
+    },
+    {
+      "rank": 2,
       "titleZh": "Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？",
       "titleEn": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
       "source": "TechCrunch AI",
@@ -22,28 +45,6 @@
           "labelZh": "阅读原文",
           "labelEn": "Read source",
           "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
-        }
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "“AI 切尔诺贝利”：安全人才外流冲击 OpenAI、Anthropic 和 Google - Axios",
-      "titleEn": "\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios",
-      "source": "Google News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-19",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：“AI 切尔诺贝利”：安全人才流失内部打击 OpenAI、Anthropic 和 Google Axios",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: \"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google &nbsp;&nbsp; Axios",
-      "overviewZh": "Google News AI 发布了有关“AI 切尔诺贝利”的最新更新：OpenAI、Anthropic 和 Google 面临的安全人才流失内部 - Axios”。",
-      "overviewEn": "Google News AI published a new update about “\"AI Chernobyl\": Inside the safety brain drain hitting OpenAI, Anthropic and Google - Axios”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVklZQTJZaFlabEhSMlBsR1BJZFJNaDF4UGxEd1dXUFZQUHVMLTRsUmViZTVjWU1QMFltT1Z6R0tnWExlTW1IT21Ja2VXRTRTbUZuS0lCdVNmX0NTMC0xNDdLRE9lNl9QQndXbHpXeEZ2dXZQVV8ycGlzVzg3UmNyM2U2WnE?oc=5"
         }
       ],
       "tags": [
@@ -74,24 +75,24 @@
     },
     {
       "rank": 4,
-      "titleZh": "生物医学 EmbeddingGemma 简介",
-      "titleEn": "Introducing EmbeddingGemma for Biomedicine",
+      "titleZh": "谷歌2026年回顾：代理时代的研究突破",
+      "titleEn": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
       "source": "Google AI Blog",
-      "category": "Model",
-      "publishedAt": "2026-12-17",
-      "summaryZh": "谷歌人工智能博客报道了人工智能模型的开发。来源要点：使用 EmbeddingGemma 为生物医学构建跨文本、图像和单细胞数据的私有、多模式搜索和分类。",
-      "summaryEn": "Google AI Blog reports a model development in AI. Key point from the source: Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-      "overviewZh": "Google AI 博客发布了有关“生物医学 EmbeddingGemma 简介”的最新更新。",
-      "overviewEn": "Google AI Blog published a new update about “Introducing EmbeddingGemma for Biomedicine”.",
+      "category": "Industry",
+      "publishedAt": "2026-12-18",
+      "summaryZh": "谷歌人工智能博客报道了人工智能的行业发展。来源要点：回顾谷歌一年来所取得的进步，它改变了人们工作、创造和解决问题的方式。",
+      "summaryEn": "Google AI Blog reports an industry development in AI. Key point from the source: Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "overviewZh": "谷歌人工智能博客发布了关于“谷歌2026年回顾：代理时代的研究突破”的最新更新。",
+      "overviewEn": "Google AI Blog published a new update about “Google’s 2026 year in review: Research breakthroughs for the agentic era”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
         }
       ],
       "tags": [
-        "AI"
+        "Agents"
       ]
     },
     {
