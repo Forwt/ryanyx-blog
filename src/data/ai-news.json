@@ -1,50 +1,52 @@
 {
-  "updatedAt": "2026-12-21T02:05:49.073Z",
+  "updatedAt": "2026-12-22T03:56:04.893Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-50711810023",
+  "edition": "github-50967436023",
   "items": [
     {
       "rank": 1,
-      "titleZh": "谷歌研究推出用于 Agentic LLM 微调的 Model Specializer",
-      "titleEn": "Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost",
-      "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-20",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：Google Research 推出用于 Agentic LLM 微调的 Model Specializer MarkTechPost",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning &nbsp;&nbsp; MarkTechPost",
-      "overviewZh": "Google News AI 发布了有关“Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Google Research Unveils Model Specializer for Agentic LLM Fine-Tuning - MarkTechPost”.",
+      "titleZh": "Earendil 发布开源代理操作系统 Pi Roam",
+      "titleEn": "Earendil releases Pi Roam, an open source agentic operating system",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "publishedAt": "2026-12-21",
+      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：编码工具 Pi 的制造商 Earendil 已筹集 2500 万美元的种子资金，并推出了开源代理操作系统 Pi Roam。",
+      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "overviewZh": "TechCrunch AI 发布了有关“Earendil 发布 Pi Roam，一款开源代理操作系统”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Earendil releases Pi Roam, an open source agentic operating system”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Z9IBngFBVV95cUxONXhQWmoxeWxVTE1iUkg0UlpWMk1oeUN1MmZMSm9tcVBNWFJ1TUFMeDlxeUh6dEdBYzB3eWwyb0xPTlNaRW52Um5waXdDUTBqLUo4M0dhX3R6QXZ5aFVwXzhxd3Z3RUJST3prOFlMTUlmZGR4UnZndG9hbkhDbXk0bTl4S3Nud2tpbktsSmtNTFNuNmE1SzkxRWRTQ0U2Zw?oc=5"
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
         }
       ],
       "tags": [
         "Agents",
-        "Models"
+        "Products",
+        "Open source",
+        "Business"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "Anthropic 限制人工智能研究是为了安全，还是为了“压制”其竞争对手？",
-      "titleEn": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-19",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源要点：Anthropic 表示，“我们预计这种方法不会受欢迎。”",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Anthropic said, \"We expect this approach to be unpopular.\"",
-      "overviewZh": "TechCrunch AI 发布了关于“Anthropic 是为了安全而限制人工智能研究，还是为了‘压制’其竞争对手？”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?”.",
+      "titleZh": "OpenAI Voyager 简介",
+      "titleEn": "Introducing OpenAI Voyager",
+      "source": "OpenAI Blog",
+      "category": "Industry",
+      "publishedAt": "2026-12-21",
+      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：OpenAI Voyager 是一个新程序，让公司和研究人员能够实现人工智能功能的下一个重大飞跃，以解决长期存在的问题并实现以前不可能的结果。",
+      "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "overviewZh": "OpenAI 博客发布了有关“OpenAI Voyager 简介”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “Introducing OpenAI Voyager”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          "url": "https://openai.com/index/voyager"
         }
       ],
       "tags": [
@@ -53,68 +55,69 @@
     },
     {
       "rank": 3,
-      "titleZh": "ChatGPT 的 Skydive 语音控制现已登陆 Windows",
-      "titleEn": "ChatGPT’s Skydive voice control is now on Windows",
+      "titleZh": "Anthropic 推出新模型，对人工智能研究有争议的限制",
+      "titleEn": "Anthropic debuts new models with controversial restrictions on AI research",
       "source": "The Verge AI",
-      "category": "Product",
-      "publishedAt": "2026-12-18",
-      "summaryZh": "The Verge AI 报道了人工智能领域的产品开发。消息来源的要点：OpenAI 今天宣布，本周早些时候，OpenAI 刚刚在 macOS 上推出了适用于 macOS 计算机的 Skydive 语音控制模式，但现在可以在 Windows 上的 ChatGPT 桌面应用程序上使用该模式。",
-      "summaryEn": "The Verge AI reports a product development in AI. Key point from the source: OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
-      "overviewZh": "The Verge AI 发布了有关“ChatGPT 的 Skydive 语音控制现已在 Windows 上运行”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “ChatGPT’s Skydive voice control is now on Windows”.",
+      "category": "Model",
+      "publishedAt": "2026-12-21",
+      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：周一，Anthropic 推出了两种新模型 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 并将它们描述为“适合日常编码和专业工作的更智能模型”。但b",
+      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b",
+      "overviewZh": "The Verge AI 发布了关于“Anthropic 首次推出新模型，对人工智能研究有争议的限制”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Anthropic debuts new models with controversial restrictions on AI research”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
         }
       ],
       "tags": [
-        "Products"
+        "Models"
       ]
     },
     {
       "rank": 4,
-      "titleZh": "谷歌2026年回顾：代理时代的研究突破",
-      "titleEn": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "source": "Google AI Blog",
-      "category": "Industry",
-      "publishedAt": "2026-12-18",
-      "summaryZh": "谷歌人工智能博客报道了人工智能的行业发展。来源要点：回顾谷歌一年来所取得的进步，它改变了人们工作、创造和解决问题的方式。",
-      "summaryEn": "Google AI Blog reports an industry development in AI. Key point from the source: Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "overviewZh": "谷歌人工智能博客发布了关于“谷歌2026年回顾：代理时代的研究突破”的最新更新。",
-      "overviewEn": "Google AI Blog published a new update about “Google’s 2026 year in review: Research breakthroughs for the agentic era”.",
+      "titleZh": "随着安全争论的加剧，Anthropic 和 OpenAI 宣布了新模型 - CNBC",
+      "titleEn": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-21",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：随着安全争论的加剧，Anthropic 和 OpenAI 宣布了新模型 CNBC",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Anthropic and OpenAI announce new models as safety debate intensifies &nbsp;&nbsp; CNBC",
+      "overviewZh": "Google News AI 发布了有关“随着安全争论加剧，Anthropic 和 OpenAI 宣布新模型 - CNBC”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Anthropic and OpenAI announce new models as safety debate intensifies - CNBC”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5"
         }
       ],
       "tags": [
-        "Agents"
+        "Models"
       ]
     },
     {
       "rank": 5,
-      "titleZh": "保持在循环中：衡量人类对代理介导的人工智能研究的监督",
-      "titleEn": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "source": "OpenAI Blog",
-      "category": "Product",
-      "publishedAt": "2026-12-18",
-      "summaryZh": "OpenAI 博客报道了人工智能领域的产品开发。来源要点：OpenAI 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时做出的决策以及研究人员识别这些决策的频率。",
-      "summaryEn": "OpenAI Blog reports a product development in AI. Key point from the source: OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "overviewZh": "OpenAI 博客发布了关于“留在循环中：衡量人类对代理介导的人工智能研究的监督”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “Staying in the loop: Measuring human oversight of agent-mediated AI research”.",
+      "titleZh": "OpenAI 正在放宽对其网络安全专业人员模型的限制",
+      "titleEn": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "publishedAt": "2026-12-21",
+      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源要点：面对企业投诉，OpenAI 发布了新的网络安全模型，旨在帮助防御者更快地修补系统。",
+      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "overviewZh": "TechCrunch AI 发布了有关“OpenAI 正在放松对其网络安全专业人员模型的限制”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “OpenAI is loosening restrictions on its models for cybersecurity pros”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://openai.com/index/human-oversight-of-ai-research"
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
         }
       ],
       "tags": [
-        "Agents"
+        "Models",
+        "Products"
       ]
     }
   ]
