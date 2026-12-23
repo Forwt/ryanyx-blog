@@ -1,21 +1,21 @@
 {
-  "updatedAt": "2026-12-22T03:56:04.893Z",
+  "updatedAt": "2026-12-23T03:19:40.283Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
-  "translationMode": "google-fallback",
+  "translationMode": "fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-50967436023",
+  "edition": "github-51236490866",
   "items": [
     {
       "rank": 1,
-      "titleZh": "Earendil 发布开源代理操作系统 Pi Roam",
+      "titleZh": "AI 商业动态：Earendil releases Pi Roam, an open source agentic operating system",
       "titleEn": "Earendil releases Pi Roam, an open source agentic operating system",
       "source": "TechCrunch AI",
       "category": "Business",
       "publishedAt": "2026-12-21",
-      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：编码工具 Pi 的制造商 Earendil 已筹集 2500 万美元的种子资金，并推出了开源代理操作系统 Pi Roam。",
+      "summaryZh": "TechCrunch AI 发布了一条与 AI 相关的商业动态。原文要点：Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
       "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "overviewZh": "TechCrunch AI 发布了有关“Earendil 发布 Pi Roam，一款开源代理操作系统”的最新更新。",
+      "overviewZh": "TechCrunch AI 发布了关于「Earendil releases Pi Roam, an open source agentic operating system」的最新动态。",
       "overviewEn": "TechCrunch AI published a new update about “Earendil releases Pi Roam, an open source agentic operating system”.",
       "links": [
         {
@@ -33,14 +33,37 @@
     },
     {
       "rank": 2,
-      "titleZh": "OpenAI Voyager 简介",
+      "titleZh": "AI 模型动态：Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+      "titleEn": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-22",
+      "summaryZh": "Google News AI 发布了一条与 AI 相关的模型动态。原文要点：Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities &nbsp;&nbsp; The Hacker News",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities &nbsp;&nbsp; The Hacker News",
+      "overviewZh": "Google News AI 发布了关于「Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News」的最新动态。",
+      "overviewEn": "Google News AI published a new update about “Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "AI 行业动态：Introducing OpenAI Voyager",
       "titleEn": "Introducing OpenAI Voyager",
       "source": "OpenAI Blog",
       "category": "Industry",
       "publishedAt": "2026-12-21",
-      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：OpenAI Voyager 是一个新程序，让公司和研究人员能够实现人工智能功能的下一个重大飞跃，以解决长期存在的问题并实现以前不可能的结果。",
+      "summaryZh": "OpenAI Blog 发布了一条与 AI 相关的行业动态。原文要点：OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "overviewZh": "OpenAI 博客发布了有关“OpenAI Voyager 简介”的最新更新。",
+      "overviewZh": "OpenAI Blog 发布了关于「Introducing OpenAI Voyager」的最新动态。",
       "overviewEn": "OpenAI Blog published a new update about “Introducing OpenAI Voyager”.",
       "links": [
         {
@@ -54,15 +77,15 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "Anthropic 推出新模型，对人工智能研究有争议的限制",
+      "rank": 4,
+      "titleZh": "AI 模型动态：Anthropic debuts new models with controversial restrictions on AI research",
       "titleEn": "Anthropic debuts new models with controversial restrictions on AI research",
       "source": "The Verge AI",
       "category": "Model",
       "publishedAt": "2026-12-21",
-      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：周一，Anthropic 推出了两种新模型 - Claude Opus 5.6 和 Claude Sonnet 5.6 - 并将它们描述为“适合日常编码和专业工作的更智能模型”。但b",
+      "summaryZh": "The Verge AI 发布了一条与 AI 相关的模型动态。原文要点：On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b",
       "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b",
-      "overviewZh": "The Verge AI 发布了关于“Anthropic 首次推出新模型，对人工智能研究有争议的限制”的最新更新。",
+      "overviewZh": "The Verge AI 发布了关于「Anthropic debuts new models with controversial restrictions on AI research」的最新动态。",
       "overviewEn": "The Verge AI published a new update about “Anthropic debuts new models with controversial restrictions on AI research”.",
       "links": [
         {
@@ -76,48 +99,25 @@
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "随着安全争论的加剧，Anthropic 和 OpenAI 宣布了新模型 - CNBC",
-      "titleEn": "Anthropic and OpenAI announce new models as safety debate intensifies - CNBC",
-      "source": "Google News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-21",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：随着安全争论的加剧，Anthropic 和 OpenAI 宣布了新模型 CNBC",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: Anthropic and OpenAI announce new models as safety debate intensifies &nbsp;&nbsp; CNBC",
-      "overviewZh": "Google News AI 发布了有关“随着安全争论加剧，Anthropic 和 OpenAI 宣布新模型 - CNBC”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Anthropic and OpenAI announce new models as safety debate intensifies - CNBC”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT2tWdXQxSlM5UU5QVjRpLUt3SjdXN08yZ29BTDN6TDQ3dGw1VVZlOWlOQ2h4VEZXM3lyNWpUb0xvSTdpUmtDU0prUlYtRHBsOFZqSkt2cjBtTGo1RUFpSjN6T0FZdG0wcDUwQTF5ZGR1ZmhXTkhMWnhrOWt5ektlWEVB0gGHAUFVX3lxTE5FUFUyM1VybXJQSlFEamRBY1BndTFHWGRObklKeXp3WXVCUjVSdGk3bFJJb0M0eVRXR1VzdmlfWmRJOTZDS1dIXy04c1gxUHB1T1U5UzVjWUZJSmVTRm1uUWFId1Y3ZjIySnBPRm1uaVY1a1JxdGZ3d29hTHhtTlpPMHJsWE9sOA?oc=5"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "OpenAI 正在放宽对其网络安全专业人员模型的限制",
-      "titleEn": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "source": "TechCrunch AI",
-      "category": "Business",
-      "publishedAt": "2026-12-21",
-      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源要点：面对企业投诉，OpenAI 发布了新的网络安全模型，旨在帮助防御者更快地修补系统。",
-      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "overviewZh": "TechCrunch AI 发布了有关“OpenAI 正在放松对其网络安全专业人员模型的限制”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “OpenAI is loosening restrictions on its models for cybersecurity pros”.",
+      "titleZh": "AI 行业动态：Google to ban AI agents and autonomous browsers from its ad platforms",
+      "titleEn": "Google to ban AI agents and autonomous browsers from its ad platforms",
+      "source": "Hacker News AI",
+      "category": "Industry",
+      "publishedAt": "2026-12-23",
+      "summaryZh": "Hacker News AI 发布了一条与 AI 相关的行业动态。原文要点：Article URL: https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium Comments URL: https://news.ycombinator.com/item?id=51016677 Points: 9 # Comments: 3",
+      "summaryEn": "Hacker News AI reports an industry development in AI. Key point from the source: Article URL: https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium Comments URL: https://news.ycombinator.com/item?id=51016677 Points: 9 # Comments: 3",
+      "overviewZh": "Hacker News AI 发布了关于「Google to ban AI agents and autonomous browsers from its ad platforms」的最新动态。",
+      "overviewEn": "Hacker News AI published a new update about “Google to ban AI agents and autonomous browsers from its ad platforms”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+          "url": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium"
         }
       ],
       "tags": [
-        "Models",
-        "Products"
+        "Agents"
       ]
     }
   ]
