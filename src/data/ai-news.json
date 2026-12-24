@@ -1,21 +1,66 @@
 {
-  "updatedAt": "2026-12-23T03:19:40.283Z",
+  "updatedAt": "2026-12-24T03:15:51.769Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
-  "translationMode": "fallback",
+  "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-51236490866",
+  "edition": "github-51498724238",
   "items": [
     {
       "rank": 1,
-      "titleZh": "AI 商业动态：Earendil releases Pi Roam, an open source agentic operating system",
+      "titleZh": "克劳德现在拒绝做大量数学题",
+      "titleEn": "Claude is refusing to do a ton of math now",
+      "source": "The Verge AI",
+      "category": "Model",
+      "publishedAt": "2026-12-23",
+      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：周一，Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这是其公开发布的两个最智能、最强大的人工智能模型。",
+      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
+      "overviewZh": "The Verge AI 发布了有关“克劳德现在拒绝做大量数学”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Claude is refusing to do a ton of math now”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "AI 安全报告揭示了 Anthropic 内部代理群的新细节 - SiliconANGLE",
+      "titleEn": "AI safety report reveals new details about Anthropic’s internal agent swarms - SiliconANGLE",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-23",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：AI 安全报告揭示了有关 Anthropic 内部代理群的新细节 SiliconANGLE",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: AI safety report reveals new details about Anthropic’s internal agent swarms &nbsp;&nbsp; SiliconANGLE",
+      "overviewZh": "谷歌新闻 AI 发布了关于“人工智能安全报告揭示了有关 Anthropic 内部代理群的新细节 - SiliconANGLE”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “AI safety report reveals new details about Anthropic’s internal agent swarms - SiliconANGLE”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5"
+        }
+      ],
+      "tags": [
+        "Agents"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "Earendil 发布开源代理操作系统 Pi Roam",
       "titleEn": "Earendil releases Pi Roam, an open source agentic operating system",
       "source": "TechCrunch AI",
       "category": "Business",
       "publishedAt": "2026-12-21",
-      "summaryZh": "TechCrunch AI 发布了一条与 AI 相关的商业动态。原文要点：Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：编码工具 Pi 的制造商 Earendil 已筹集 2500 万美元的种子资金，并推出了开源代理操作系统 Pi Roam。",
       "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "overviewZh": "TechCrunch AI 发布了关于「Earendil releases Pi Roam, an open source agentic operating system」的最新动态。",
+      "overviewZh": "TechCrunch AI 发布了有关“Earendil 发布 Pi Roam，一款开源代理操作系统”的最新更新。",
       "overviewEn": "TechCrunch AI published a new update about “Earendil releases Pi Roam, an open source agentic operating system”.",
       "links": [
         {
@@ -32,38 +77,15 @@
       ]
     },
     {
-      "rank": 2,
-      "titleZh": "AI 模型动态：Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
-      "titleEn": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News",
-      "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-22",
-      "summaryZh": "Google News AI 发布了一条与 AI 相关的模型动态。原文要点：Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities &nbsp;&nbsp; The Hacker News",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities &nbsp;&nbsp; The Hacker News",
-      "overviewZh": "Google News AI 发布了关于「Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News」的最新动态。",
-      "overviewEn": "Google News AI published a new update about “Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities - The Hacker News”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1Nek9Zd0RQNVdwcEszRGxOTmU5cmV6RjU4elNmb3dpRjVabnhpTGgydmhnbVJPUmhiNEw1Z3ZmRnFRWWVjVU1LdS1DZUhEa2laMVQ2OGQzRFNwZm8wencwTXFFd2c2UHYxTXBaMy1RU0NGNHBwWjgwS2RfX2hiZw?oc=5"
-        }
-      ],
-      "tags": [
-        "Models",
-        "Products"
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "AI 行业动态：Introducing OpenAI Voyager",
+      "rank": 4,
+      "titleZh": "OpenAI Voyager 简介",
       "titleEn": "Introducing OpenAI Voyager",
       "source": "OpenAI Blog",
       "category": "Industry",
       "publishedAt": "2026-12-21",
-      "summaryZh": "OpenAI Blog 发布了一条与 AI 相关的行业动态。原文要点：OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：OpenAI Voyager 是一个新程序，让公司和研究人员能够实现人工智能功能的下一个重大飞跃，以解决长期存在的问题并实现以前不可能的结果。",
       "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "overviewZh": "OpenAI Blog 发布了关于「Introducing OpenAI Voyager」的最新动态。",
+      "overviewZh": "OpenAI 博客发布了有关“OpenAI Voyager 简介”的最新更新。",
       "overviewEn": "OpenAI Blog published a new update about “Introducing OpenAI Voyager”.",
       "links": [
         {
@@ -77,47 +99,26 @@
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "AI 模型动态：Anthropic debuts new models with controversial restrictions on AI research",
-      "titleEn": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge AI",
-      "category": "Model",
-      "publishedAt": "2026-12-21",
-      "summaryZh": "The Verge AI 发布了一条与 AI 相关的模型动态。原文要点：On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b",
-      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the b",
-      "overviewZh": "The Verge AI 发布了关于「Anthropic debuts new models with controversial restrictions on AI research」的最新动态。",
-      "overviewEn": "The Verge AI published a new update about “Anthropic debuts new models with controversial restrictions on AI research”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "AI 行业动态：Google to ban AI agents and autonomous browsers from its ad platforms",
-      "titleEn": "Google to ban AI agents and autonomous browsers from its ad platforms",
-      "source": "Hacker News AI",
-      "category": "Industry",
-      "publishedAt": "2026-12-23",
-      "summaryZh": "Hacker News AI 发布了一条与 AI 相关的行业动态。原文要点：Article URL: https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium Comments URL: https://news.ycombinator.com/item?id=51016677 Points: 9 # Comments: 3",
-      "summaryEn": "Hacker News AI reports an industry development in AI. Key point from the source: Article URL: https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium Comments URL: https://news.ycombinator.com/item?id=51016677 Points: 9 # Comments: 3",
-      "overviewZh": "Hacker News AI 发布了关于「Google to ban AI agents and autonomous browsers from its ad platforms」的最新动态。",
-      "overviewEn": "Hacker News AI published a new update about “Google to ban AI agents and autonomous browsers from its ad platforms”.",
+      "titleZh": "GPT-Ada 加入 Microsoft Foundry 中的 6.3 Astra：来自云客户信任的针对世界上最困难问题的前沿智能",
+      "titleEn": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "source": "Microsoft Azure Blog",
+      "category": "Infrastructure",
+      "publishedAt": "2026-12-21",
+      "summaryZh": "Microsoft Azure 博客报道了人工智能基础设施的发展。来源要点：OpenAI 的 GPT-Ada 已在 Microsoft Foundry 中为特定客户群提供私人预览版。",
+      "summaryEn": "Microsoft Azure Blog reports an infrastructure development in AI. Key point from the source: OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.",
+      "overviewZh": "Microsoft Azure 博客发布了有关“GPT-Ada 加入 Microsoft Foundry 中的 6.3 Astra：来自云客户信任的世界上最困难问题的前沿智能”的新更新。",
+      "overviewEn": "Microsoft Azure Blog published a new update about “GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium"
+          "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
         }
       ],
       "tags": [
-        "Agents"
+        "Models",
+        "Infrastructure"
       ]
     }
   ]
