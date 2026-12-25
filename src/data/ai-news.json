@@ -1,97 +1,93 @@
 {
-  "updatedAt": "2026-12-24T03:15:51.769Z",
+  "updatedAt": "2026-12-25T03:07:30.914Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-51498724238",
+  "edition": "github-51714442706",
   "items": [
     {
       "rank": 1,
-      "titleZh": "克劳德现在拒绝做大量数学题",
-      "titleEn": "Claude is refusing to do a ton of math now",
-      "source": "The Verge AI",
-      "category": "Model",
-      "publishedAt": "2026-12-23",
-      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的要点：周一，Anthropic 发布了 Claude Opus 5.6 和 Claude Sonnet 5.6，这是其公开发布的两个最智能、最强大的人工智能模型。",
-      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available.",
-      "overviewZh": "The Verge AI 发布了有关“克劳德现在拒绝做大量数学”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Claude is refusing to do a ton of math now”.",
+      "titleZh": "OpenAI 发布有关其 AI 集体婚礼的照片和详细信息 - 今日美国",
+      "titleEn": "OpenAI releases photos, details about its AI group wedding - USA Today",
+      "source": "Google News AI",
+      "category": "Product",
+      "publishedAt": "2026-12-24",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 发布了有关其 AI 集体婚礼的照片和详细信息 《今日美国》",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI releases photos, details about its AI group wedding &nbsp;&nbsp; USA Today",
+      "overviewZh": "谷歌新闻 AI 发布了有关“OpenAI 发布有关其 AI 团体婚礼的照片和详细信息 - 今日美国”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI releases photos, details about its AI group wedding - USA Today”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5KcEJtejVIaExpQ0JLTm9UdzhtelJzVFhGV3pZNzdYN01UU2VSUGtqakd5X1ZIZ3NZYlAtS1htR3AwdmQzQ0pjLXN1U0JrWFNoYzQ3MnNNbG1JQ2ZaWnJ4VzNhNVhzTHFLdHl6cTlWaS00VWdvSHc5NVJtcVVpWnlLbmxlZ0VoeHltdkpPM0tLdw?oc=5"
         }
       ],
       "tags": [
-        "Models",
         "Products"
       ]
     },
     {
       "rank": 2,
-      "titleZh": "AI 安全报告揭示了 Anthropic 内部代理群的新细节 - SiliconANGLE",
-      "titleEn": "AI safety report reveals new details about Anthropic’s internal agent swarms - SiliconANGLE",
-      "source": "Google News AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-23",
-      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：AI 安全报告揭示了有关 Anthropic 内部代理群的新细节 SiliconANGLE",
-      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: AI safety report reveals new details about Anthropic’s internal agent swarms &nbsp;&nbsp; SiliconANGLE",
-      "overviewZh": "谷歌新闻 AI 发布了关于“人工智能安全报告揭示了有关 Anthropic 内部代理群的新细节 - SiliconANGLE”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “AI safety report reveals new details about Anthropic’s internal agent swarms - SiliconANGLE”.",
+      "titleZh": "OS3 软件大改让 Rabbit R1 获得“重生”",
+      "titleEn": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge AI",
+      "category": "Industry",
+      "publishedAt": "2026-12-24",
+      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源的关键点：Rabbit 已经更新了 R1，这是首批进入市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。",
+      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
+      "overviewZh": "The Verge AI 发布了有关“Rabbit R1 通过 OS3 软件检修获得‘重生’”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZTdORlptaTh6MWtBTHBRc08yVTBRVmZzdmdLejBwbG1sZEJxTVA2ckFzUWRoZng3OWdfYmNxbUZmb2F2TGtDYXpwWlp2bzZwUnNSWGRjcExLNWlQWlFWRU83cUQ3N3lLWEt6OGVnbTJPRm16alZtZEV1bHB3UVBHcW9SMXg5ejVkNk9CVE42dzJDTGMwVkNPcU51T2JJcWlLOEZKNmtCRnlBQU9iUnZuN0dn?oc=5"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
         }
       ],
       "tags": [
-        "Agents"
+        "AI"
       ]
     },
     {
       "rank": 3,
-      "titleZh": "Earendil 发布开源代理操作系统 Pi Roam",
-      "titleEn": "Earendil releases Pi Roam, an open source agentic operating system",
+      "titleZh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用",
+      "titleEn": "Popular to-do app Things now works with ChatGPT and Claude",
       "source": "TechCrunch AI",
-      "category": "Business",
-      "publishedAt": "2026-12-21",
-      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。消息来源的要点：编码工具 Pi 的制造商 Earendil 已筹集 2500 万美元的种子资金，并推出了开源代理操作系统 Pi Roam。",
-      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "overviewZh": "TechCrunch AI 发布了有关“Earendil 发布 Pi Roam，一款开源代理操作系统”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Earendil releases Pi Roam, an open source agentic operating system”.",
+      "category": "Industry",
+      "publishedAt": "2026-12-24",
+      "summaryZh": "TechCrunch AI 报告了人工智能的行业发展。来源要点：用户现在可以要求他们喜欢的人工智能助手在 Things 中创建待办事项、组织项目和管理日程安排。",
+      "summaryEn": "TechCrunch AI reports an industry development in AI. Key point from the source: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "overviewZh": "TechCrunch AI 发布了有关“热门待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Popular to-do app Things now works with ChatGPT and Claude”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
         }
       ],
       "tags": [
-        "Agents",
-        "Products",
-        "Open source",
-        "Business"
+        "Models"
       ]
     },
     {
       "rank": 4,
-      "titleZh": "OpenAI Voyager 简介",
-      "titleEn": "Introducing OpenAI Voyager",
+      "titleZh": "OpenAI 安全案例方法的更新",
+      "titleEn": "An update on OpenAI’s approach to safety cases",
       "source": "OpenAI Blog",
-      "category": "Industry",
-      "publishedAt": "2026-12-21",
-      "summaryZh": "OpenAI 博客报道了人工智能的行业发展。来源要点：OpenAI Voyager 是一个新程序，让公司和研究人员能够实现人工智能功能的下一个重大飞跃，以解决长期存在的问题并实现以前不可能的结果。",
-      "summaryEn": "OpenAI Blog reports an industry development in AI. Key point from the source: OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "overviewZh": "OpenAI 博客发布了有关“OpenAI Voyager 简介”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “Introducing OpenAI Voyager”.",
+      "category": "Policy",
+      "publishedAt": "2026-12-22",
+      "summaryZh": "OpenAI 博客报告了人工智能的政策发展。来源要点：OpenAI 使用安全案例来决定何时开始或暂停训练运行。",
+      "summaryEn": "OpenAI Blog reports a policy development in AI. Key point from the source: OpenAI uses safety cases to decide when to start or pause a training run.",
+      "overviewZh": "OpenAI 博客发布了有关“OpenAI 安全案例方法更新”的最新更新。",
+      "overviewEn": "OpenAI Blog published a new update about “An update on OpenAI’s approach to safety cases”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://openai.com/index/voyager"
+          "url": "https://openai.com/index/openai-safety-cases-update"
         }
       ],
       "tags": [
@@ -100,25 +96,24 @@
     },
     {
       "rank": 5,
-      "titleZh": "GPT-Ada 加入 Microsoft Foundry 中的 6.3 Astra：来自云客户信任的针对世界上最困难问题的前沿智能",
-      "titleEn": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "source": "Microsoft Azure Blog",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-21",
-      "summaryZh": "Microsoft Azure 博客报道了人工智能基础设施的发展。来源要点：OpenAI 的 GPT-Ada 已在 Microsoft Foundry 中为特定客户群提供私人预览版。",
-      "summaryEn": "Microsoft Azure Blog reports an infrastructure development in AI. Key point from the source: OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.",
-      "overviewZh": "Microsoft Azure 博客发布了有关“GPT-Ada 加入 Microsoft Foundry 中的 6.3 Astra：来自云客户信任的世界上最困难问题的前沿智能”的新更新。",
-      "overviewEn": "Microsoft Azure Blog published a new update about “GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust”.",
+      "titleZh": "OpenAI 发布了由人工智能机器人创建的奇怪图像，这些机器人结婚并生了一个“女儿” - 纽约邮报",
+      "titleEn": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ - New York Post",
+      "source": "Google News AI",
+      "category": "Product",
+      "publishedAt": "2026-12-24",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 发布了人工智能机器人创建的奇怪图像，这些机器人结婚并育有一个“女儿”纽约邮报",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ &nbsp;&nbsp; New York Post",
+      "overviewZh": "谷歌新闻 AI 发布了关于“OpenAI 发布了由结婚并育有‘女儿’的人工智能机器人创建的奇怪图像 - 纽约邮报”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ - New York Post”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/"
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFJ6UnAxd0prTVRCSGEzNlllNUEwQ3NNcU52RFY0bWN5Q2hYLUU0cGVocEVKdkVncmpuNTNQXzA3WWVlWDNfWjFLSlNmRzlRZ3FTSHBVbnhySUJrTm5QbFd1aE1Ba29NUEFzbFpYUFhLRWtWamdpX2FFbUZWd2RONk0yMUtIdEZ1UEN5QncxVjhBOEVqOGlkSklzOVFMeHF6ck1uWl82d0Z5d3RaOW1OaS0yNjcxQld1Q2dqQUt4LUJpTHM?oc=5"
         }
       ],
       "tags": [
-        "Models",
-        "Infrastructure"
+        "Products"
       ]
     }
   ]
