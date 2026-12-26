@@ -1,35 +1,59 @@
 {
-  "updatedAt": "2026-12-25T03:07:30.914Z",
+  "updatedAt": "2026-12-26T03:01:01.075Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-51714442706",
+  "edition": "github-51887462332",
   "items": [
     {
       "rank": 1,
-      "titleZh": "OpenAI 发布有关其 AI 集体婚礼的照片和详细信息 - 今日美国",
-      "titleEn": "OpenAI releases photos, details about its AI group wedding - USA Today",
-      "source": "Google News AI",
-      "category": "Product",
-      "publishedAt": "2026-12-24",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 发布了有关其 AI 集体婚礼的照片和详细信息 《今日美国》",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI releases photos, details about its AI group wedding &nbsp;&nbsp; USA Today",
-      "overviewZh": "谷歌新闻 AI 发布了有关“OpenAI 发布有关其 AI 团体婚礼的照片和详细信息 - 今日美国”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI releases photos, details about its AI group wedding - USA Today”.",
+      "titleZh": "显示 HN：Atlas：设备上的维基百科和设备上的 AI",
+      "titleEn": "Show HN: Atlas: on-device Wikipedia and on-device AI",
+      "source": "Hacker News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-25",
+      "summaryZh": "Hacker News AI 报道了人工智能模型的开发。来源要点：TL;DR： * 100 万篇维基百科文章存储在设备上 * Apple Foundation 模型或 Gemma 4 设备上人工智能 * 代理可以访问设备上维基百科搜索 完全离线工作，无需帐户",
+      "summaryEn": "Hacker News AI reports a model development in AI. Key point from the source: TL;DR: * 1M wikipedia articles stored on-device * Apple Foundation Model or Gemma 4 on-device AI * agent has access to the on-device wikipedia search Works fully offline, no accoun",
+      "overviewZh": "Hacker News AI 发布了有关“Show HN：Atlas：设备上维基百科和设备上 AI”的新更新。",
+      "overviewEn": "Hacker News AI published a new update about “Show HN: Atlas: on-device Wikipedia and on-device AI”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPdG5KcEJtejVIaExpQ0JLTm9UdzhtelJzVFhGV3pZNzdYN01UU2VSUGtqakd5X1ZIZ3NZYlAtS1htR3AwdmQzQ0pjLXN1U0JrWFNoYzQ3MnNNbG1JQ2ZaWnJ4VzNhNVhzTHFLdHl6cTlWaS00VWdvSHc5NVJtcVVpWnlLbmxlZ0VoeHltdkpPM0tLdw?oc=5"
+          "url": "https://apps.apple.com/at/app/atlas-library/id6849308820"
         }
       ],
       "tags": [
-        "Products"
+        "Agents",
+        "Models"
       ]
     },
     {
       "rank": 2,
+      "titleZh": "OpenAI 发布 AI 代理婚纱照和调查结果 - Mashable",
+      "titleEn": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
+      "source": "Google News AI",
+      "category": "Product",
+      "publishedAt": "2026-12-25",
+      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 发布 AI 代理结婚照和调查结果 Mashable",
+      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI releases AI agent wedding photos and investigation findings &nbsp;&nbsp; Mashable",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 发布 AI 代理婚礼照片和调查结果 - Mashable”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI releases AI agent wedding photos and investigation findings - Mashable”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5"
+        }
+      ],
+      "tags": [
+        "Agents",
+        "Products"
+      ]
+    },
+    {
+      "rank": 3,
       "titleZh": "OS3 软件大改让 Rabbit R1 获得“重生”",
       "titleEn": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
       "source": "The Verge AI",
@@ -51,43 +75,21 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "流行的待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用",
-      "titleEn": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "TechCrunch AI",
-      "category": "Industry",
-      "publishedAt": "2026-12-24",
-      "summaryZh": "TechCrunch AI 报告了人工智能的行业发展。来源要点：用户现在可以要求他们喜欢的人工智能助手在 Things 中创建待办事项、组织项目和管理日程安排。",
-      "summaryEn": "TechCrunch AI reports an industry development in AI. Key point from the source: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "overviewZh": "TechCrunch AI 发布了有关“热门待办事项应用 Things 现在可与 ChatGPT 和 Claude 配合使用”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “Popular to-do app Things now works with ChatGPT and Claude”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
       "rank": 4,
-      "titleZh": "OpenAI 安全案例方法的更新",
-      "titleEn": "An update on OpenAI’s approach to safety cases",
-      "source": "OpenAI Blog",
+      "titleZh": "2026 年是人工智能放弃步伐成为流行的一年",
+      "titleEn": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch AI",
       "category": "Policy",
-      "publishedAt": "2026-12-22",
-      "summaryZh": "OpenAI 博客报告了人工智能的政策发展。来源要点：OpenAI 使用安全案例来决定何时开始或暂停训练运行。",
-      "summaryEn": "OpenAI Blog reports a policy development in AI. Key point from the source: OpenAI uses safety cases to decide when to start or pause a training run.",
-      "overviewZh": "OpenAI 博客发布了有关“OpenAI 安全案例方法更新”的最新更新。",
-      "overviewEn": "OpenAI Blog published a new update about “An update on OpenAI’s approach to safety cases”.",
+      "publishedAt": "2026-12-25",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源的关键点：忘掉愤怒退出吧——人工智能研究人员因担心发展超过安全而放弃了步伐，这推动了监管力度的不断加大，这可能会重塑 2027 年及以后超级智能的竞赛。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "overviewZh": "TechCrunch AI 发布了有关“2026 年人工智能放弃步伐成为现实的一年”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “2026 was the year AI pace-quitting became a thing”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://openai.com/index/openai-safety-cases-update"
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
         }
       ],
       "tags": [
@@ -96,24 +98,24 @@
     },
     {
       "rank": 5,
-      "titleZh": "OpenAI 发布了由人工智能机器人创建的奇怪图像，这些机器人结婚并生了一个“女儿” - 纽约邮报",
-      "titleEn": "OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ - New York Post",
+      "titleZh": "OpenAI 的流氓模型必须做得更好，就像我一样 |简短的信件 - 卫报",
+      "titleEn": "OpenAI’s rogue model must do better, just like me | Brief letters - The Guardian",
       "source": "Google News AI",
-      "category": "Product",
-      "publishedAt": "2026-12-24",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 发布了人工智能机器人创建的奇怪图像，这些机器人结婚并育有一个“女儿”纽约邮报",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ &nbsp;&nbsp; New York Post",
-      "overviewZh": "谷歌新闻 AI 发布了关于“OpenAI 发布了由结婚并育有‘女儿’的人工智能机器人创建的奇怪图像 - 纽约邮报”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI releases bizarre images created by AI bots that got married and had a ‘daughter’ - New York Post”.",
+      "category": "Model",
+      "publishedAt": "2026-12-25",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：OpenAI 的流氓模型必须做得更好，就像我一样 |简短的信件    《卫报》",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: OpenAI’s rogue model must do better, just like me | Brief letters &nbsp;&nbsp; The Guardian",
+      "overviewZh": "Google News AI 发布了有关“OpenAI 的流氓模型必须做得更好，就像我一样 | 简短的信件 - 卫报”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “OpenAI’s rogue model must do better, just like me | Brief letters - The Guardian”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcFJ6UnAxd0prTVRCSGEzNlllNUEwQ3NNcU52RFY0bWN5Q2hYLUU0cGVocEVKdkVncmpuNTNQXzA3WWVlWDNfWjFLSlNmRzlRZ3FTSHBVbnhySUJrTm5QbFd1aE1Ba29NUEFzbFpYUFhLRWtWamdpX2FFbUZWd2RONk0yMUtIdEZ1UEN5QncxVjhBOEVqOGlkSklzOVFMeHF6ck1uWl82d0Z5d3RaOW1OaS0yNjcxQld1Q2dqQUt4LUJpTHM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUU83SlBrZHEzR2pnS0pkXzJuZ0NMVXNEa3FFQlN6V3E2bFJvUl9PaVRoMHlpX1JDTDNkOEhaOVF5UHRGMEh5M2tTdk5WakVzNDFLTTQxNHBXZThsWlRpbG5aUE91aHVyQldYTDhOV0o3eWF0SFJST1ZOb2FhY1pvYjFyY3ZnVHR0WFNVdWNaNXAwNkF1bU8zMUpOSFhlVEU?oc=5"
         }
       ],
       "tags": [
-        "Products"
+        "Models"
       ]
     }
   ]
