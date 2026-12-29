@@ -1,73 +1,27 @@
 {
-  "updatedAt": "2026-12-27T02:34:25.031Z",
+  "updatedAt": "2026-12-29T04:38:52.954Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
   "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-52045077195",
+  "edition": "github-52450254210",
   "items": [
     {
       "rank": 1,
-      "titleZh": "AI 初创公司将 26.4B 推理模型塞入无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 — Neutrino-2 每秒达到 102 个令牌，但早期测试人员报告出现无限循环 - Tom's Hardware",
-      "titleEn": "AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops - Tom's Hardware",
+      "titleZh": "仅需 60 美元即可终身使用 Claude、ChatGPT 和超过 320 个 AI 模型 - Mashable",
+      "titleEn": "Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal - Mashable",
       "source": "Google News AI",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-26",
-      "summaryZh": "Google News AI 报道了人工智能基础设施的发展。来源要点：AI 初创公司将 26.4B 推理模型塞入无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中 — Neutrino-2 每秒达到 102 个令牌，但早期测试人员报告无限循环 &",
-      "summaryEn": "Google News AI reports an infrastructure development in AI. Key point from the source: AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops &",
-      "overviewZh": "Google News AI 发布了有关“AI 初创公司将 26.4B 推理模型塞入无风扇 MacBook Air 和 8GB Nvidia GPU 的 4.8GB 文件中的新更新 - Neutrino-2 每秒达到 102 个令牌，但早期测试人员报告无限循环 - Tom's Hardware”。",
-      "overviewEn": "Google News AI published a new update about “AI startup crams 26.4B reasoning model into 4.8GB file for fanless MacBook Air and 8GB Nvidia GPUs — Neutrino-2 hits 102 tokens per second, but early testers report endless loops - Tom's Hardware”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxPZ2tkcnpUYnVZU005UkIyLUxRcjVDTE15aWtlUUhPWmVFTmRUbnk1OFl2Z1FiMU5jRjR4RExRSllrU0RZMVExcGdyLVUwU25CTlN5SkJiVF9pMWd1aU9ZSWZfdFZLN1BKNUcwSjFmejE0QmpRcmhESjFPT0lJRXIwWmFPOFhqWGNpeFl3OUhXQkpIb0Vid2FsZ0JiRTBtQ3BuaWhGSjFtbmNkVmxVWTQ5MDVGVWR2X1psaXpjVm1YRXJhckVQa2s3Y28tczNQcHc2MV9ubEFPMFM5YTRkNVZ6cGJyQTBpSGdOQXhxZnZQS01qbEE0RjJuS2ZwUzNWSUIzZ1Zmb3dwanZBYW1LREJWSFZxTDBXSWtiV3NxSlFINjdpNU0xTTVPY2hYbnU5MnFPVjJwY1ZvY0ctdGpSbC1qWmt1dFlUd2hHeS13ZHFLS1AxdzBCcUpYY3RhWmhyOTA?oc=5"
-        }
-      ],
-      "tags": [
-        "Models",
-        "Business",
-        "Infrastructure"
-      ]
-    },
-    {
-      "rank": 2,
-      "titleZh": "OS3 软件大改让 Rabbit R1 获得“重生”",
-      "titleEn": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "source": "The Verge AI",
-      "category": "Industry",
-      "publishedAt": "2026-12-24",
-      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源的关键点：Rabbit 已经更新了 R1，这是首批进入市场的专用人工智能设备之一，其新软件被称为“重生”，为那些反响不佳的硬件带来了“重生”。",
-      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware.",
-      "overviewZh": "The Verge AI 发布了有关“Rabbit R1 通过 OS3 软件检修获得‘重生’”的最新更新。",
-      "overviewEn": "The Verge AI published a new update about “Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-        }
-      ],
-      "tags": [
-        "AI"
-      ]
-    },
-    {
-      "rank": 3,
-      "titleZh": "美国法案将要求身份检查才能下载某些人工智能模型",
-      "titleEn": "US bill would require identity checks to download certain AI models",
-      "source": "Hacker News AI",
       "category": "Model",
-      "publishedAt": "2026-12-26",
-      "summaryZh": "Hacker News AI 报道了人工智能模型的开发。来源要点：文章网址：https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models 评论网址：https://news.ycombinator.com/item?id=51068225",
-      "summaryEn": "Hacker News AI reports a model development in AI. Key point from the source: Article URL: https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models Comments URL: https://news.ycombinator.com/item?id=51068225 ",
-      "overviewZh": "Hacker News AI 发布了有关“美国法案将要求身份检查才能下载某些 AI 模型”的最新更新。",
-      "overviewEn": "Hacker News AI published a new update about “US bill would require identity checks to download certain AI models”.",
+      "publishedAt": "2026-12-28",
+      "summaryZh": "Google News AI 报道了人工智能模型的开发。来源要点：通过 60 美元的 Mashable 交易，终身使用 Claude、ChatGPT 和超过 320 个 AI 模型",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal &nbsp;&nbsp; Mashable",
+      "overviewZh": "Google News AI 发布了有关“通过 60 美元优惠终身使用 Claude、ChatGPT 和超过 320 个 AI 模型 - Mashable”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Get access to Claude, ChatGPT, and over 320 AI models for life with this $60 deal - Mashable”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models"
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWU04cHNTajlsRExCLW9sY1h6dzF6VmN1eGpCMXpLRTZLMVZDd2R2U3U5bkhoSzE0Rld4TDhSWHZjbjg5REpmcHJPTVlUMjNfSnFnc1d4bHk1TzBKSmtseS0zTGpGUDJ6ckdyLVJ6a3JaQUJSU0tfX3pXWGttWWM5NGgxT2RfZw?oc=5"
         }
       ],
       "tags": [
@@ -75,21 +29,65 @@
       ]
     },
     {
-      "rank": 4,
-      "titleZh": "2026 年是人工智能放弃步伐成为流行的一年",
-      "titleEn": "2026 was the year AI pace-quitting became a thing",
-      "source": "TechCrunch AI",
-      "category": "Policy",
-      "publishedAt": "2026-12-25",
-      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源的关键点：忘掉愤怒退出吧——人工智能研究人员因担心发展超过安全而放弃了步伐，这推动了监管力度的不断加大，这可能会重塑 2027 年及以后超级智能的竞赛。",
-      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "overviewZh": "TechCrunch AI 发布了有关“2026 年人工智能放弃步伐成为现实的一年”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “2026 was the year AI pace-quitting became a thing”.",
+      "rank": 2,
+      "titleZh": "Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起",
+      "titleEn": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+      "source": "Hacker News AI",
+      "category": "Model",
+      "publishedAt": "2026-12-29",
+      "summaryZh": "Hacker News AI 报道了人工智能模型的开发。来源要点：我训练了一个 29M 参数的模型来去除像《蒙娜丽莎》这样有很多裂缝的老画作的裂缝。",
+      "summaryEn": "Hacker News AI reports a model development in AI. Key point from the source: I trained a 29M parameter model to remove cracks from old paintings like the Mona Lisa, which has a lot of cracks.",
+      "overviewZh": "Hacker News AI 发布了有关“Show HN：Uncraq：在浏览器中将 Humpty Dumpty 与 AI 重新组合在一起”的最新更新。",
+      "overviewEn": "Hacker News AI published a new update about “Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+          "url": "https://omalled.com/projects/apps/uncraq/"
+        }
+      ],
+      "tags": [
+        "Models"
+      ]
+    },
+    {
+      "rank": 3,
+      "titleZh": "当 OpenAI 发布您的路线图时：2027 年人工智能创始人的 5 堂课",
+      "titleEn": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch AI",
+      "category": "Business",
+      "publishedAt": "2026-12-28",
+      "summaryZh": "TechCrunch AI 报告了人工智能领域的业务发展。来源要点：随着 OpenAI 和 Anthropic 向新市场扩张，一位风险投资家和两位科技高管为希望在 2027 年保持竞争力并取得成功的 AI 初创公司创始人分享了五个经验教训。",
+      "summaryEn": "TechCrunch AI reports a business development in AI. Key point from the source: As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "overviewZh": "TechCrunch AI 发布了关于“OpenAI 发布路线图时：2027 年人工智能创始人的 5 堂课”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “When OpenAI ships your roadmap: 5 lessons for AI founders in 2027”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        }
+      ],
+      "tags": [
+        "Business"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "AI竞赛走向何方？",
+      "titleEn": "The AI race to where?",
+      "source": "The Verge AI",
+      "category": "Industry",
+      "publishedAt": "2026-12-28",
+      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源的关键点：无论我们试图通过人工智能实现什么目标，感觉我们做得还不够快。",
+      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.",
+      "overviewZh": "The Verge AI 发布了有关“AI 竞赛到哪里？”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “The AI race to where?”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
         }
       ],
       "tags": [
@@ -98,25 +96,24 @@
     },
     {
       "rank": 5,
-      "titleZh": "OpenAI 发布 AI 代理婚纱照和调查结果 - Mashable",
-      "titleEn": "OpenAI releases AI agent wedding photos and investigation findings - Mashable",
-      "source": "Google News AI",
-      "category": "Product",
-      "publishedAt": "2026-12-25",
-      "summaryZh": "Google News AI 报道了人工智能产品的开发。来源要点：OpenAI 发布 AI 代理结婚照和调查结果 Mashable",
-      "summaryEn": "Google News AI reports a product development in AI. Key point from the source: OpenAI releases AI agent wedding photos and investigation findings &nbsp;&nbsp; Mashable",
-      "overviewZh": "Google News AI 发布了有关“OpenAI 发布 AI 代理婚礼照片和调查结果 - Mashable”的最新更新。",
-      "overviewEn": "Google News AI published a new update about “OpenAI releases AI agent wedding photos and investigation findings - Mashable”.",
+      "titleZh": "谷歌表示正在增加防护措施以防止 Gemini 削弱密码学",
+      "titleEn": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "source": "TechCrunch AI",
+      "category": "Policy",
+      "publishedAt": "2026-12-27",
+      "summaryZh": "TechCrunch AI 报告了人工智能的政策发展。消息来源的要点：对于科技公司来说，以安全的名义限制人工智能模型的功能可能是一个令人担忧的决定。",
+      "summaryEn": "TechCrunch AI reports a policy development in AI. Key point from the source: It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "overviewZh": "TechCrunch AI 发布了有关“谷歌表示正在添加护栏以防止 Gemini 削弱密码学”的最新更新。",
+      "overviewEn": "TechCrunch AI published a new update about “Google says it’s adding guardrails to prevent Gemini from weakening cryptography”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBydDl5eHNaTW9PTkZGaURYREhvdHBXU3IxRE0xWU1SQTBDN3lZN2NtVGtrZWtfQmd1c3hTSDlNeEl3TzVTdEZSU2ZkR0tXNkRyU0tVX3dSdEJPcEVSUnplUUFoZEpNSWMw?oc=5"
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
         }
       ],
       "tags": [
-        "Agents",
-        "Products"
+        "Models"
       ]
     }
   ]
