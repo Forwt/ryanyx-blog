@@ -1,21 +1,43 @@
 {
-  "updatedAt": "2026-12-31T03:42:19.517Z",
+  "updatedAt": "2027-01-01T03:49:00.596Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
-  "translationMode": "google-fallback",
+  "translationMode": "fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-52895753548",
+  "edition": "github-53084408980",
   "items": [
     {
       "rank": 1,
-      "titleZh": "FBI 正在调查谷歌 Gemini AI 代码泄露事件",
+      "titleZh": "AI 产品动态：The AI graveyard: a running list of projects and startups that didn’t make it",
+      "titleEn": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "source": "TechCrunch AI",
+      "category": "Product",
+      "publishedAt": "2026-12-31",
+      "summaryZh": "TechCrunch AI 发布了一条与 AI 相关的产品动态。原文要点：From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "overviewZh": "TechCrunch AI 发布了关于「The AI graveyard: a running list of projects and startups that didn’t make it」的最新动态。",
+      "overviewEn": "TechCrunch AI published a new update about “The AI graveyard: a running list of projects and startups that didn’t make it”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+        }
+      ],
+      "tags": [
+        "Products"
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "AI 模型动态：Google’s Gemini AI code breach is being investigated by the FBI",
       "titleEn": "Google’s Gemini AI code breach is being investigated by the FBI",
       "source": "The Verge AI",
       "category": "Model",
       "publishedAt": "2026-12-30",
-      "summaryZh": "The Verge AI 报道了人工智能模型的开发。消息来源的关键点：据报道，美国联邦调查局正在调查针对谷歌的网络攻击，该攻击使黑客能够从最近发布的两个 Gemini AI 模型中窃取代码。",
+      "summaryZh": "The Verge AI 发布了一条与 AI 相关的模型动态。原文要点：The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
       "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-      "overviewZh": "The Verge AI 发布了有关“FBI 正在调查 Google Gemini AI 代码泄露事件”的最新更新。",
+      "overviewZh": "The Verge AI 发布了关于「Google’s Gemini AI code breach is being investigated by the FBI」的最新动态。",
       "overviewEn": "The Verge AI published a new update about “Google’s Gemini AI code breach is being investigated by the FBI”.",
       "links": [
         {
@@ -30,15 +52,38 @@
       ]
     },
     {
-      "rank": 2,
-      "titleZh": "2026 年我们发布的 60 项重大公告",
+      "rank": 3,
+      "titleZh": "AI 模型动态：River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE",
+      "titleEn": "River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE",
+      "source": "Google News AI",
+      "category": "Model",
+      "publishedAt": "2027-01-01",
+      "summaryZh": "Google News AI 发布了一条与 AI 相关的模型动态。原文要点：River AI releases cutting-edge River-1-Base model developed in 60 days &nbsp;&nbsp; SiliconANGLE",
+      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: River AI releases cutting-edge River-1-Base model developed in 60 days &nbsp;&nbsp; SiliconANGLE",
+      "overviewZh": "Google News AI 发布了关于「River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE」的最新动态。",
+      "overviewEn": "Google News AI published a new update about “River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA?oc=5"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Products"
+      ]
+    },
+    {
+      "rank": 4,
+      "titleZh": "AI 产品动态：60 of our biggest announcements in 2026",
       "titleEn": "60 of our biggest announcements in 2026",
       "source": "Google AI Blog",
       "category": "Product",
       "publishedAt": "2026-12-29",
-      "summaryZh": "谷歌人工智能博客报道了人工智能产品的开发。消息来源的要点：2026 年 60 款顶级 Google AI 发布的逐月时间表，包括 Gemini 4、Gemini Omni、Pixel 11 等。",
+      "summaryZh": "Google AI Blog 发布了一条与 AI 相关的产品动态。原文要点：A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
       "summaryEn": "Google AI Blog reports a product development in AI. Key point from the source: A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "overviewZh": "Google AI 博客发布了有关“2026 年 60 项最重大公告”的最新更新。",
+      "overviewZh": "Google AI Blog 发布了关于「60 of our biggest announcements in 2026」的最新动态。",
       "overviewEn": "Google AI Blog published a new update about “60 of our biggest announcements in 2026”.",
       "links": [
         {
@@ -53,69 +98,25 @@
       ]
     },
     {
-      "rank": 3,
-      "titleZh": "谷歌称黑客窃取了两个 Gemini AI 模型，这是第一起已知的领先公司盗窃事件 - 以色列时报",
-      "titleEn": "Google says hacker stole two Gemini AI models, in 1st known theft from a leading firm - The Times of Israel",
-      "source": "Google News AI",
-      "category": "Model",
-      "publishedAt": "2026-12-30",
-      "summaryZh": "Google News AI 报道了人工智能模型的开发。消息来源的关键点：谷歌称黑客窃取了两个 Gemini AI 模型，这是第一起已知的领先公司盗窃事件",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: Google says hacker stole two Gemini AI models, in 1st known theft from a leading firm &nbsp;&nbsp; The Times of Israel",
-      "overviewZh": "谷歌新闻 AI 发布了有关“谷歌称黑客窃取了两个 Gemini AI 模型，这是来自一家领先公司——以色列时报”的第一起已知盗窃案的最新更新。",
-      "overviewEn": "Google News AI published a new update about “Google says hacker stole two Gemini AI models, in 1st known theft from a leading firm - The Times of Israel”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVE5N2JCUXNQNE5JOFFZQ0NWdGNKVG1nbWl1THFoVFBHanVScGZucnh6bFdKUVN3UFcyV1FZMkZmR3BRMk4tMzczbnFycVlNR2FPUElkZWNsWC1vcGpXbks1ODBvUXNlMWd2U2VyRm9mN2VZZHc5MVdWX3RndkgtaVpRcGVhckZpdWtKMldvWmtQTjd3YU16QzZCTjhmZFI0WjdrSmlNbmo0X1Jwc0xOdEhLcjVoUdIBuwFBVV95cUxOZjFYa0tsZWwwQzM2cW9Wb29hZWUzSm9oc2hzWWV0dHFBU01OTDRLUGt6UWJ6RUxVS3E3TlJYWU1vY2xlbkdJZWRlS2Z5dGtHVjdOd3prZDdyR3RibXlfZjBCTUZQRDJBUmVuX3dPVG1vTkgtN1NDZGk0RHNLanhQVVo4cEx1ZS1OUk5CTTFoYVYyTTNWaTRKS09tSm9rZjduZ2huMFRBREhRWWxvYlJKWUFyWVlyNE9FNTNn?oc=5"
-        }
-      ],
-      "tags": [
-        "Models"
-      ]
-    },
-    {
-      "rank": 4,
-      "titleZh": "小鹏汽车首席执行官表示，人形机器人可能比汽车更有利可图",
-      "titleEn": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "source": "TechCrunch AI",
-      "category": "Industry",
-      "publishedAt": "2026-12-29",
-      "summaryZh": "TechCrunch AI 报告了人工智能的行业发展。消息来源要点：小鹏汽车创始人兼首席执行官何小鹏告诉 TechCrunch，他预计公司的人形机器人业务在三到四年内将产生比汽车业务更多的利润。",
-      "summaryEn": "TechCrunch AI reports an industry development in AI. Key point from the source: XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
-      "overviewZh": "TechCrunch AI 发布了有关“小鹏汽车首席执行官表示人形机器人可能比其汽车更有利可图”的最新更新。",
-      "overviewEn": "TechCrunch AI published a new update about “XPeng CEO says humanoid robots could become more profitable than its cars”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-        }
-      ],
-      "tags": [
-        "Robotics"
-      ]
-    },
-    {
       "rank": 5,
-      "titleZh": "英伟达资助了大量人工智能公司——现在可能会让它们陷入困境",
-      "titleEn": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "source": "The Verge AI",
-      "category": "Infrastructure",
-      "publishedAt": "2026-12-30",
-      "summaryZh": "The Verge AI 报告了人工智能基础设施的发展情况。消息来源的要点：Neoclouds 是一家购买 Nvidia 芯片并将计算资源出租给开发和运行 AI 模型的公司的公司，它们准备迎接动荡的 2027 年。",
-      "summaryEn": "The Verge AI reports an infrastructure development in AI. Key point from the source: Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.",
-      "overviewZh": "The Verge AI 发布了一篇关于“Nvidia 资助了人工智能公司激增的最新消息——现在可能会让它们陷入困境”。",
-      "overviewEn": "The Verge AI published a new update about “Nvidia funded an explosion of AI companies — now it might leave them hanging”.",
+      "titleZh": "AI 政策动态：Be Nice to AI, for Your Own Safety, Professors Warn",
+      "titleEn": "Be Nice to AI, for Your Own Safety, Professors Warn",
+      "source": "Hacker News AI",
+      "category": "Policy",
+      "publishedAt": "2027-01-01",
+      "summaryZh": "Hacker News AI 发布了一条与 AI 相关的政策动态。原文要点：Article URL: https://today.ucsd.edu/story/can-ai-trust-humans Comments URL: https://news.ycombinator.com/item?id=51141125 Points: 6 # Comments: 1",
+      "summaryEn": "Hacker News AI reports a policy development in AI. Key point from the source: Article URL: https://today.ucsd.edu/story/can-ai-trust-humans Comments URL: https://news.ycombinator.com/item?id=51141125 Points: 6 # Comments: 1",
+      "overviewZh": "Hacker News AI 发布了关于「Be Nice to AI, for Your Own Safety, Professors Warn」的最新动态。",
+      "overviewEn": "Hacker News AI published a new update about “Be Nice to AI, for Your Own Safety, Professors Warn”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+          "url": "https://today.ucsd.edu/story/can-ai-trust-humans"
         }
       ],
       "tags": [
-        "Models"
+        "AI"
       ]
     }
   ]
