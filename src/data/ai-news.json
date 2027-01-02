@@ -1,21 +1,45 @@
 {
-  "updatedAt": "2027-01-01T03:49:00.596Z",
+  "updatedAt": "2027-01-02T03:30:09.474Z",
   "timezone": "Asia/Shanghai",
   "freshnessHours": 72,
-  "translationMode": "fallback",
+  "translationMode": "google-fallback",
   "generatedBy": "scripts/update-ai-news.mjs",
-  "edition": "github-53084408980",
+  "edition": "github-53242265003",
   "items": [
     {
       "rank": 1,
-      "titleZh": "AI 产品动态：The AI graveyard: a running list of projects and startups that didn’t make it",
+      "titleZh": "Anthropic 正在进行的隐私风暴测试了本地运行的人工智能的情况 - 2027 年为开放权重和云模型之间的激烈战斗奠定了基础 - Tom's Hardware",
+      "titleEn": "Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models - Tom's Hardware",
+      "source": "Google News AI",
+      "category": "Infrastructure",
+      "publishedAt": "2027-01-01",
+      "summaryZh": "Google News AI 报道了人工智能基础设施的发展。来源要点：Anthropic 正在进行的隐私风暴测试了本地运行的人工智能的情况 - 2027 年为开放权重和云模型之间的激烈战斗奠定了基础 Tom's Hardware",
+      "summaryEn": "Google News AI reports an infrastructure development in AI. Key point from the source: Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models &nbsp;&nbsp; Tom's Hardware",
+      "overviewZh": "Google News AI 发布了关于“Anthropic 正在进行的隐私风暴测试了本地运行的 AI 的情况——2027 年为开放权重和云模型之间的激烈战斗奠定了基础——汤姆的硬件”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “Anthropic's ongoing privacy firestorm tests the case for locally run AI — 2027 sets the stage for a fierce battle between open weights and cloud models - Tom's Hardware”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxOMXI5cXNLbHJid3pEbUM4Q09OUllOeVJyR2JJUUNpLW9wWEZWa21yR3ZNeWtiVUZteEgzb3JkVVR3WXYwNVhxT2tpZlI5bUR6akUtek5uZENrQk1xeFFjR3laclpPc0xCSER0MWNoUmp5dWg3NkN1RE5ESjJKVy0zUjhCVzRQX2dkSVFfVU1WV3doTTliWWxXVmgxMHRFczNqSGxHNGtLY0tLZVBLXzg5NW5WaWxaOVRJb3NxRWFJNkxvUS16YkxOckdwTDlHTzBZVDJXMzIxYVdmUlhhdTZTM1VBeTZOMmlEQXA5NWcySDFNNlQzR3FkRS03TXJyMTJzTnRRNnFDQXFFbGdIRi1UMHBjT19VYzMyM3poUWNVcEJhNkdJM3hJY0hjSU5neWxiMWlFYld3aEFUWjQ?oc=5"
+        }
+      ],
+      "tags": [
+        "Models",
+        "Open source",
+        "Infrastructure"
+      ]
+    },
+    {
+      "rank": 2,
+      "titleZh": "人工智能墓地：未成功的项目和初创公司的清单",
       "titleEn": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "source": "TechCrunch AI",
       "category": "Product",
       "publishedAt": "2026-12-31",
-      "summaryZh": "TechCrunch AI 发布了一条与 AI 相关的产品动态。原文要点：From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "summaryZh": "TechCrunch AI 报道了人工智能的产品开发。消息来源要点：从苹果一再推迟 Siri AI 到 OpenAI 混乱的“超级应用”推出，以下是关闭或未达到预期的 AI 项目。",
       "summaryEn": "TechCrunch AI reports a product development in AI. Key point from the source: From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "overviewZh": "TechCrunch AI 发布了关于「The AI graveyard: a running list of projects and startups that didn’t make it」的最新动态。",
+      "overviewZh": "TechCrunch AI 发布了有关“人工智能墓地：未成功的项目和初创公司的运行列表”的最新更新。",
       "overviewEn": "TechCrunch AI published a new update about “The AI graveyard: a running list of projects and startups that didn’t make it”.",
       "links": [
         {
@@ -29,94 +53,70 @@
       ]
     },
     {
-      "rank": 2,
-      "titleZh": "AI 模型动态：Google’s Gemini AI code breach is being investigated by the FBI",
-      "titleEn": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "source": "The Verge AI",
-      "category": "Model",
-      "publishedAt": "2026-12-30",
-      "summaryZh": "The Verge AI 发布了一条与 AI 相关的模型动态。原文要点：The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-      "summaryEn": "The Verge AI reports a model development in AI. Key point from the source: The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
-      "overviewZh": "The Verge AI 发布了关于「Google’s Gemini AI code breach is being investigated by the FBI」的最新动态。",
-      "overviewEn": "The Verge AI published a new update about “Google’s Gemini AI code breach is being investigated by the FBI”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
-        }
-      ],
-      "tags": [
-        "Models",
-        "Products"
-      ]
-    },
-    {
       "rank": 3,
-      "titleZh": "AI 模型动态：River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE",
-      "titleEn": "River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE",
-      "source": "Google News AI",
-      "category": "Model",
+      "titleZh": "Anthropic 表示，它“无意”将聊天和位置数据发送给第三方",
+      "titleEn": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "source": "The Verge AI",
+      "category": "Industry",
       "publishedAt": "2027-01-01",
-      "summaryZh": "Google News AI 发布了一条与 AI 相关的模型动态。原文要点：River AI releases cutting-edge River-1-Base model developed in 60 days &nbsp;&nbsp; SiliconANGLE",
-      "summaryEn": "Google News AI reports a model development in AI. Key point from the source: River AI releases cutting-edge River-1-Base model developed in 60 days &nbsp;&nbsp; SiliconANGLE",
-      "overviewZh": "Google News AI 发布了关于「River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE」的最新动态。",
-      "overviewEn": "Google News AI published a new update about “River AI releases cutting-edge River-1-Base model developed in 60 days - SiliconANGLE”.",
+      "summaryZh": "The Verge AI 报道了人工智能的行业发展。消息来源要点：Anthropic 表示，两年多来，它“无意”将 Claude 的聊天标题和位置数据发送到第三方欺诈预防平台 Sift。",
+      "summaryEn": "The Verge AI reports an industry development in AI. Key point from the source: Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+      "overviewZh": "The Verge AI 发布了有关“Anthropic 表示‘无意’将聊天和位置数据发送给第三方”的最新更新。",
+      "overviewEn": "The Verge AI published a new update about “Anthropic says it ‘unintentionally’ sent chat and location data to a third party”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT3ZLdHBISzRBNlBfcHlPZVREdmZkTnFwSW9rVEI0NzFWdS16UkY3Si1yNHpNSVZWeWlZVlhZaGQxWGJVTFU0MU1oclBkOV9QZ0x2RUp3VDY4b3ZwSWdYTDVsR1E0bnhiMlRCOEZhczVCTXVUQUlnbTdtN2RIVWpxYkp0akJ4VEJPMXdjajFTMDZQWVRFb2xKcXNVSFM5WUtXbXVXUWFzNVl2UTA?oc=5"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
         }
       ],
       "tags": [
-        "Models",
-        "Products"
+        "Models"
       ]
     },
     {
       "rank": 4,
-      "titleZh": "AI 产品动态：60 of our biggest announcements in 2026",
-      "titleEn": "60 of our biggest announcements in 2026",
-      "source": "Google AI Blog",
-      "category": "Product",
-      "publishedAt": "2026-12-29",
-      "summaryZh": "Google AI Blog 发布了一条与 AI 相关的产品动态。原文要点：A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "summaryEn": "Google AI Blog reports a product development in AI. Key point from the source: A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
-      "overviewZh": "Google AI Blog 发布了关于「60 of our biggest announcements in 2026」的最新动态。",
-      "overviewEn": "Google AI Blog published a new update about “60 of our biggest announcements in 2026”.",
+      "titleZh": "人工智能让我失去了人性",
+      "titleEn": "AI Has Dehumanized Me",
+      "source": "Hacker News AI",
+      "category": "Industry",
+      "publishedAt": "2027-01-02",
+      "summaryZh": "Hacker News AI 报道了人工智能的行业发展。来源要点：在人类存在的大部分时间里，从技术上来说，一个人的生活看起来几乎与他们祖父的生活相同。",
+      "summaryEn": "Hacker News AI reports an industry development in AI. Key point from the source: For most of human existence, a person's life would look nearly identical to their grandfather's life, technologically.",
+      "overviewZh": "Hacker News AI 发布了有关“AI 使我失去人性”的最新更新。",
+      "overviewEn": "Hacker News AI published a new update about “AI Has Dehumanized Me”.",
       "links": [
         {
           "labelZh": "阅读原文",
           "labelEn": "Read source",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+          "url": "https://news.ycombinator.com/item?id=51154938"
+        }
+      ],
+      "tags": [
+        "AI"
+      ]
+    },
+    {
+      "rank": 5,
+      "titleZh": "中国发布完整的人工智能法律草案，可以对外国限制进行报复——拟议的规则允许北京和国务院部门收紧法学硕士护栏，监管离岸提供商 - Tom's Hardware",
+      "titleEn": "China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers - Tom's Hardware",
+      "source": "Google News AI",
+      "category": "Policy",
+      "publishedAt": "2027-01-01",
+      "summaryZh": "Google News AI 报道了人工智能的政策发展。来源要点：中国发布完整的人工智能法律草案，可以对外国限制进行报复——拟议的规则允许北京和国务院部门收紧LLM护栏，规范离岸",
+      "summaryEn": "Google News AI reports a policy development in AI. Key point from the source: China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore",
+      "overviewZh": "谷歌新闻人工智能发布了关于“中国发布完整的人工智能法律草案，可以对外国限制进行报复——拟议的规则允许北京和国务院部门收紧法学硕士护栏，监管离岸提供商——汤姆的硬件”的最新更新。",
+      "overviewEn": "Google News AI published a new update about “China releases full AI law draft, enables retaliation against foreign restrictions — proposed rules allow Beijing and State departments to tighten LLM guardrails, regulate offshore providers - Tom's Hardware”.",
+      "links": [
+        {
+          "labelZh": "阅读原文",
+          "labelEn": "Read source",
+          "url": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxPLUtiMjZUSDdRREd0cjdyamdQVXZ4T2dlbDNxY1VxZGNQdUFVeGhJQ0FTMkRlWU5WREw1cHBSOFc3U2V5cmw0d1BPRkZXZGNMZjdrUVNHYXBMWFVPM0VSbDh3a2NXN0VURWFIMkM5WG5waEU2N2VQcFNYak5vMlB3T2d6cEsxaFBZcnNCN0R4MVIyaXI2UkVZeVl0ck9MdXdmWFluU09iZC1oWFlaMzlHM08xSjhucWVYYjZKVElOTUw4TU4tbEtiRy16TGFEQmJlcDBnaTFtSjJGNkQtTDVGSk9iOTNsOWxtQmlpNWc2NkJIWkU1UW9yU29wZWJkenFnU290bzh2NEFfNFZQaVRiWHIzeGZjM1l4ODB6YlhOdTRRWnFhcDJtNWgzcl9mYmZCSDV0Ml91N1l5M3oyRGFQX1JjVzhLcWU4SE5YZWNTbmZ1RFRRQm1V?oc=5"
         }
       ],
       "tags": [
         "Models",
         "Products"
-      ]
-    },
-    {
-      "rank": 5,
-      "titleZh": "AI 政策动态：Be Nice to AI, for Your Own Safety, Professors Warn",
-      "titleEn": "Be Nice to AI, for Your Own Safety, Professors Warn",
-      "source": "Hacker News AI",
-      "category": "Policy",
-      "publishedAt": "2027-01-01",
-      "summaryZh": "Hacker News AI 发布了一条与 AI 相关的政策动态。原文要点：Article URL: https://today.ucsd.edu/story/can-ai-trust-humans Comments URL: https://news.ycombinator.com/item?id=51141125 Points: 6 # Comments: 1",
-      "summaryEn": "Hacker News AI reports a policy development in AI. Key point from the source: Article URL: https://today.ucsd.edu/story/can-ai-trust-humans Comments URL: https://news.ycombinator.com/item?id=51141125 Points: 6 # Comments: 1",
-      "overviewZh": "Hacker News AI 发布了关于「Be Nice to AI, for Your Own Safety, Professors Warn」的最新动态。",
-      "overviewEn": "Hacker News AI published a new update about “Be Nice to AI, for Your Own Safety, Professors Warn”.",
-      "links": [
-        {
-          "labelZh": "阅读原文",
-          "labelEn": "Read source",
-          "url": "https://today.ucsd.edu/story/can-ai-trust-humans"
-        }
-      ],
-      "tags": [
-        "AI"
       ]
     }
   ]
